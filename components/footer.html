@@ -1,0 +1,385 @@
+
+<style>
+  /* ==========================================
+     G-FORCE - COMPACT MATTE BLACK FOOTER
+  ========================================== */
+
+  .gf-footer {
+    background: #090c09;
+    color: #aab5aa;
+    border-top: 1px solid rgba(57, 255, 20, .3);
+    font-family: "Fira Sans", sans-serif;
+  }
+
+  .gf-footer-main {
+    display: grid;
+    grid-template-columns: 1.35fr .7fr 1fr 1.3fr;
+    gap: 2.5rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .gf-footer-brand {
+    max-width: 300px;
+  }
+
+  .gf-flogo {
+    display: inline-flex;
+    padding: 7px;
+    background: #f8f9fa;
+    border-radius: 3px;
+  }
+
+  .gf-flogo img {
+    width: 115px;
+    height: auto;
+    display: block;
+  }
+
+  .gf-footer-brand h4 {
+    color: #fff;
+    font-size: .92rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    line-height: 1.5;
+  }
+
+  .gf-footer-brand p {
+    color: #9ba69b;
+    font-size: .82rem;
+    line-height: 1.65;
+    margin-top: .55rem;
+  }
+
+  .gf-footer-brand .gf-tagline {
+    color: var(--neon, #39ff14);
+    font-weight: 700;
+    font-size: .9rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+
+  .gf-footer h3 {
+    color: #fff;
+    font-size: .86rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    margin-bottom: .85rem;
+    padding-bottom: .55rem;
+    border-bottom: 1px solid rgba(57, 255, 20, .22);
+  }
+
+  .gf-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .gf-footer ul li {
+    margin-bottom: .38rem;
+  }
+
+  .gf-footer ul a {
+    color: #aab5aa;
+    font-size: .82rem;
+    line-height: 1.5;
+    transition: color .2s, transform .2s;
+  }
+
+  .gf-footer ul a:hover {
+    color: var(--neon, #39ff14);
+  }
+
+  /* Contact Details */
+  .gf-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: .65rem;
+    margin-bottom: .65rem !important;
+  }
+
+  .gf-contact i {
+    color: var(--neon, #39ff14);
+    width: 15px;
+    margin-top: .2rem;
+    flex: none;
+    font-size: .82rem;
+  }
+
+  .gf-contact a {
+    overflow-wrap: anywhere;
+  }
+
+  .gf-contact strong {
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  /* Bottom Bar */
+  .gf-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .08);
+  }
+
+  .gf-footer-bottom .container {
+    padding-top: .85rem;
+    padding-bottom: .85rem;
+    font-size: .76rem;
+    color: #849084;
+  }
+
+  /* Floating Buttons */
+  .gf-fab {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 40;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #1faa55;
+    color: #fff;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .3);
+    transition: transform .3s, background .3s;
+  }
+
+  .gf-fab:hover {
+    transform: scale(1.06);
+    background: #168d46;
+  }
+
+  .gf-top {
+    position: fixed;
+    right: 19px;
+    bottom: 79px;
+    z-index: 40;
+    width: 43px;
+    height: 43px;
+    border: 1px solid rgba(57, 255, 20, .4);
+    background: #101510;
+    color: var(--neon, #39ff14);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: .3s;
+    cursor: pointer;
+  }
+
+  .gf-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .gf-top:hover {
+    background: var(--neon, #39ff14);
+    color: #080a08;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .gf-footer-main {
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .gf-footer-brand {
+      max-width: 100%;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .gf-footer-main {
+      grid-template-columns: 1fr 1fr;
+      gap: 1.6rem 1.2rem;
+      padding-top: 2rem;
+      padding-bottom: 1.5rem;
+    }
+
+    .gf-footer-brand {
+      grid-column: 1 / -1;
+    }
+
+    .gf-footer-brand p {
+      max-width: 420px;
+    }
+
+    .gf-footer h3 {
+      font-size: .8rem;
+      margin-bottom: .65rem;
+    }
+
+    .gf-footer ul a {
+      font-size: .78rem;
+    }
+
+    .gf-contact {
+      grid-column: 1 / -1;
+    }
+
+    .gf-footer-bottom .container {
+      padding-right: 5rem;
+      font-size: .7rem;
+      line-height: 1.5;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .gf-footer-main {
+      grid-template-columns: 1fr;
+    }
+
+    .gf-footer-brand,
+    .gf-contact {
+      grid-column: auto;
+    }
+  }
+</style>
+
+<footer class="gf-footer" id="site-footer">
+
+  <div class="container gf-footer-main">
+
+    <!-- Brand -->
+    <div class="gf-footer-brand">
+
+      <a class="gf-flogo" href="index.html">
+        <img src="assets/images/logo/g-force-logo.png"
+          alt="G-FORCE logo" loading="lazy">
+      </a>
+
+      <h4>Shirsath Engineering Services Pvt Ltd</h4>
+
+      <p>
+        Engineering, construction, infrastructure, solar,
+        precast, advanced materials and consultancy services.
+      </p>
+
+      <p class="gf-tagline">
+        Building Stronger Tomorrow
+      </p>
+
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div>
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="solar-systems.html">Solar Systems</a></li>
+        <li><a href="precast-cement-products.html">Precast Cement Products</a></li>
+        <li><a href="composites-advanced-materials.html">Composites & Advanced Materials</a></li>
+        <li><a href="construction-services.html">Construction Services</a></li>
+        <li><a href="project-management-consultancy.html">Project Management Consultancy</a></li>
+        <li><a href="consultant.html">Consultant</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h3>Contact Details</h3>
+
+      <ul class="gf-contact">
+
+        <li>
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+919001947003">+91 90019 47003</a>
+        </li>
+
+        <li>
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:shirsathengineering2021@gmail.com">
+            shirsathengineering2021@gmail.com
+          </a>
+        </li>
+
+        <li>
+          <i class="fa-brands fa-whatsapp"></i>
+          <a href="https://wa.me/919001947003" target="_blank" rel="noopener">
+            Chat on WhatsApp
+          </a>
+        </li>
+
+        <li>
+          <i class="fa-solid fa-location-dot"></i>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Krishna%20Plaza%20Complex%2C%20Near%20Railway%20Station%2C%20Ambad%20Road%2C%20Jalna%20431203"
+            target="_blank" rel="noopener">
+            <strong class="block">Office</strong>
+            Krishna Plaza Complex, Near Railway Station, Ambad Road, Jalna – 431203.
+          </a>
+        </li>
+
+        <li>
+          <i class="fa-solid fa-industry"></i>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Gut%20No.%2073%2C%20Anterwala%2C%20Ambad%20Road%2C%20Jalna%20431203"
+            target="_blank" rel="noopener">
+            <strong class="block">Factory / Warehouse</strong>
+            Gut No. 73, Anterwala, Ambad Road, Jalna – 431203.
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="gf-footer-bottom">
+    <div class="container">
+      © <span data-year>2026</span> G-FORCE |
+      Shirsath Engineering Services Pvt Ltd. All rights reserved.
+    </div>
+  </div>
+
+</footer>
+
+<!-- WhatsApp -->
+<a class="gf-fab"
+  href="https://wa.me/919001947003"
+  target="_blank"
+  rel="noopener"
+  aria-label="Chat with G-FORCE on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Back to Top -->
+<button class="gf-top" type="button" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script>
+  (function () {
+    var root = document.getElementById('site-footer');
+    if (!root) return;
+
+    var year = root.querySelector('[data-year]');
+    if (year) year.textContent = new Date().getFullYear();
+
+    var top = root.querySelector('.gf-top');
+    if (!top) return;
+
+    window.addEventListener('scroll', function () {
+      top.classList.toggle('show', window.scrollY > 600);
+    }, { passive: true });
+
+    top.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
