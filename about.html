@@ -1,49 +1,548 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About Us | G-FORCE Shirsath Engineering Services Pvt Ltd</title>
-<meta name="description" content="About G-FORCE, a unit of Shirsath Engineering Services Pvt Ltd: our vision, mission, capabilities and approach.">
-<meta name="theme-color" content="#090B0F">
-<meta property="og:type" content="website">
-<meta property="og:title" content="About Us | G-FORCE Shirsath Engineering Services Pvt Ltd">
-<meta property="og:description" content="About G-FORCE, a unit of Shirsath Engineering Services Pvt Ltd: our vision, mission, capabilities and approach.">
-<meta property="og:image" content="assets/images/hero/engineers-sunset.webp">
-<link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
-<link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="assets/css/tailwind.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About Us | G-FORCE Shirsath Engineering Services Pvt Ltd</title>
+  <meta name="description"
+    content="About G-FORCE, a unit of Shirsath Engineering Services Pvt Ltd: our vision, mission, capabilities and approach.">
+  <meta name="theme-color" content="#090B0F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us | G-FORCE Shirsath Engineering Services Pvt Ltd">
+  <meta property="og:description"
+    content="About G-FORCE, a unit of Shirsath Engineering Services Pvt Ltd: our vision, mission, capabilities and approach.">
+  <meta property="og:image" content="assets/images/hero/engineers-sunset.webp">
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+  <link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <style>
+    .about-visual {
+      width: 100%;
+      height: 430px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .about-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 767px) {
+      .about-visual {
+        height: auto;
+        min-height: 250px;
+        padding: 8px;
+      }
+
+      .about-visual img {
+        height: auto;
+        max-height: 380px;
+      }
+    }
+
+
+    /* =========================================
+   VISION & MISSION SECTION
+========================================= */
+
+    .vision-mission-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Card */
+    .vm-card {
+      position: relative;
+      padding: 28px;
+      height: 100%;
+      border-radius: 18px;
+
+      background: linear-gradient(145deg,
+          rgba(255, 255, 255, 0.075),
+          rgba(255, 255, 255, 0.025));
+
+      border: 1px solid rgba(255, 255, 255, 0.11);
+
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+
+      overflow: hidden;
+
+      transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+    }
+
+    /* Background Glow */
+    .vm-card::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      right: -100px;
+
+      width: 220px;
+      height: 220px;
+
+      background: rgba(0, 206, 14, 0.09);
+      filter: blur(65px);
+      border-radius: 50%;
+
+      pointer-events: none;
+    }
+
+    /* Hover */
+    .vm-card:hover {
+      transform: translateY(-5px);
+
+      border-color: rgba(0, 206, 14, 0.35);
+
+      box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2),
+        0 0 25px rgba(0, 206, 14, 0.07);
+    }
+
+    /* Icon + Heading */
+    .vm-heading {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    /* Icon */
+    .vm-icon {
+      flex-shrink: 0;
+
+      width: 50px;
+      height: 50px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 13px;
+
+      background: rgba(0, 206, 14, 0.1);
+      border: 1px solid rgba(0, 206, 14, 0.22);
+
+      color: #00ce0e;
+      font-size: 21px;
+    }
+
+    /* Number Label */
+    .vm-number {
+      display: block;
+
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+
+      color: #00ce0e;
+      opacity: 0.85;
+    }
+
+    /* Heading */
+    .vm-title {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.3;
+
+      margin: 4px 0 0;
+      color: #fff;
+    }
+
+    /* Description */
+    .vm-description {
+      position: relative;
+
+      font-size: 14px;
+      line-height: 1.85;
+
+      color: rgba(255, 255, 255, 0.68);
+
+      max-width: 480px;
+    }
+
+    /* Supporting Points */
+    .vm-points {
+      position: relative;
+
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+
+      margin-top: 22px;
+      padding-top: 18px;
+
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .vm-points span {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+
+      font-size: 12px;
+      font-weight: 600;
+
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .vm-points i {
+      font-size: 11px;
+      color: #00ce0e;
+    }
+
+    /* Responsive */
+    @media (max-width: 767px) {
+      .vm-card {
+        padding: 23px;
+      }
+
+      .vm-heading {
+        gap: 13px;
+        margin-bottom: 16px;
+      }
+
+      .vm-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+      }
+
+      .vm-title {
+        font-size: 21px;
+      }
+
+      .vm-description {
+        font-size: 13px;
+      }
+
+      .vm-points {
+        gap: 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-<section class="hero hero-sm">
-  <div class="hero-media"><img src="assets/images/hero/engineers-sunset.webp" alt="" fetchpriority="high"></div>
-  <div class="container">
-    <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / About</nav><p class="eyebrow fade-up">About Us</p>
-    <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">A partner</span></span><span class="rise"><span style="--d:0.28s" class="gold-text">in progress</span></span></h1>
-    <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Engineering today for a stronger tomorrow.</p>
-    <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"></div>
-  </div>
-</section><section class="section"><div class="container grid lg:grid-cols-2 gap-12 items-center">
-<div class="reveal from-left"><p class="eyebrow">Who We Are</p><h2 class="h-sec">Shirsath Engineering Services Pvt Ltd</h2>
-<p class="lead mt-6">Operating under the G-FORCE brand from Jalna, we are an engineering and construction solutions provider. Our work covers civil construction, industrial projects, infrastructure, fabrication, labour and material contracts and turnkey execution.</p>
-<p class="lead mt-4">Alongside construction, we offer solar systems, precast cement products, composites and advanced construction materials, project management consultancy, and chartered civil engineer and valuation services.</p>
-<p class="font-display font-bold text-2xl gold-text uppercase mt-6">Strength • Innovation • Reliability</p></div>
-<div class="reveal from-right"><div class="offset-frame"><div class="frame cut h-72 md:h-[430px]"><img src="assets/images/about/commercial-building.webp" alt="Modern commercial building" loading="lazy"></div></div></div></div></section>
-<section class="section bg-slate blueprint"><div class="container grid md:grid-cols-2 gap-6"><article class="reveal from-left"><div class="card p-8 md:p-10"><i class="cat-icon fa-solid fa-eye !text-3xl mb-6"></i><h2 class="h-sec !text-2xl">Our Vision</h2><p class="lead mt-4">To be a leading engineering and construction company, recognised for innovation, quality and integrity.</p></div></article><article class="reveal from-right"><div class="card p-8 md:p-10"><i class="cat-icon fa-solid fa-bullseye !text-3xl mb-6"></i><h2 class="h-sec !text-2xl">Our Mission</h2><p class="lead mt-4">To deliver sustainable and innovative solutions that build a better future.</p></div></article></div></section>
-<section class="section"><div class="container"><div class="reveal mb-12 max-w-2xl mx-auto text-center flex flex-col items-center"><p class="eyebrow">Engineering Capabilities</p><h2 class="h-sec">Expertise across sectors</h2></div><div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><a class="reveal card" style="--d:0.0s" href="construction-services.html"><div class="frame h-48"><img src="assets/images/about/tower-cranes.webp" alt="Construction" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Construction <i class="fa-solid fa-arrow-right text-gold"></i></span></a><a class="reveal card" style="--d:0.1s" href="construction-services.html#road"><div class="frame h-48"><img src="assets/images/about/city-bridge.webp" alt="Infrastructure" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Infrastructure <i class="fa-solid fa-arrow-right text-gold"></i></span></a><a class="reveal card" style="--d:0.2s" href="construction-services.html#industrial"><div class="frame h-48"><img src="assets/images/projects/industrial.webp" alt="Industrial" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Industrial <i class="fa-solid fa-arrow-right text-gold"></i></span></a><a class="reveal card" style="--d:0.0s" href="solar-systems.html"><div class="frame h-48"><img src="assets/images/services/solar.webp" alt="Solar Solutions" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Solar Solutions <i class="fa-solid fa-arrow-right text-gold"></i></span></a><a class="reveal card" style="--d:0.1s" href="composites-advanced-materials.html"><div class="frame h-48"><img src="assets/images/services/composites.webp" alt="Advanced Materials" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Advanced Materials <i class="fa-solid fa-arrow-right text-gold"></i></span></a><a class="reveal card" style="--d:0.2s" href="project-management-consultancy.html"><div class="frame h-48"><img src="assets/images/services/pmc.webp" alt="Project Consultancy" loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Project Consultancy <i class="fa-solid fa-arrow-right text-gold"></i></span></a></div></div></section><section class="section bg-slate"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Our Approach</p><h2 class="h-sec">From concept to completion</h2></div><ol class="steps"><li class="reveal" style="--d:0.00s"><div class="step-n"><span>01</span></div><h3 class="h-card !text-base">Understanding Requirements</h3><p class="lead text-sm mt-2">We study your site, scope, purpose and constraints.</p></li><li class="reveal" style="--d:0.12s"><div class="step-n"><span>02</span></div><h3 class="h-card !text-base">Planning and Consultation</h3><p class="lead text-sm mt-2">Feasibility, schedule, estimate and approach are agreed.</p></li><li class="reveal" style="--d:0.24s"><div class="step-n"><span>03</span></div><h3 class="h-card !text-base">Engineering and Design</h3><p class="lead text-sm mt-2">Drawings, design coordination, BOQ and specifications.</p></li><li class="reveal" style="--d:0.36s"><div class="step-n"><span>04</span></div><h3 class="h-card !text-base">Execution and Implementation</h3><p class="lead text-sm mt-2">Site mobilisation, construction and supply, with progress monitoring.</p></li><li class="reveal" style="--d:0.48s"><div class="step-n"><span>05</span></div><h3 class="h-card !text-base">Quality and Project Delivery</h3><p class="lead text-sm mt-2">Inspection, snag closure, documentation and handover.</p></li></ol></div></section><section class="section "><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Why Choose G-FORCE</p><h2 class="h-sec">Built on engineering discipline</h2></div><ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i><h3 class="h-card">Engineering Expertise</h3><p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i><h3 class="h-card">Quality-Driven Execution</h3><p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i><h3 class="h-card">Innovative Construction Solutions</h3><p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p></div></li><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i><h3 class="h-card">Professional Project Management</h3><p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i><h3 class="h-card">Integrated Engineering Services</h3><p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i><h3 class="h-card">Reliable Project Delivery</h3><p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p></div></li></ul></div></section><section class="section isolate overflow-hidden text-center border-t border-gold/40">
-  <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp" alt="" loading="lazy">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
-  <div class="container reveal"><h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Ready to build a stronger future?</h2><p class="mt-5 max-w-xl mx-auto text-slate-200">Let’s work together on your next project.</p>
-  <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold" href="contact.html">Contact Us <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="assets/js/main.js"></script>
+  <a href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip
+    to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="hero hero-sm">
+      <div class="hero-media"><img src="assets/images/hero/engineers-sunset.webp" alt="" fetchpriority="high"></div>
+      <div class="container">
+        <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / About</nav>
+        <p class="eyebrow fade-up">About Us</p>
+        <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">A partner</span></span><span
+            class="rise"><span style="--d:0.28s" class="gold-text">in progress</span></span></h1>
+        <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Engineering today for a
+          stronger tomorrow.</p>
+        <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"></div>
+      </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="section">
+      <div class="container grid lg:grid-cols-2 gap-12 items-center">
+
+        <!-- Content -->
+        <div class="reveal from-left">
+          <p class="eyebrow">Who We Are</p>
+
+          <h2 class="h-sec">Shirsath Engineering Services Pvt Ltd</h2>
+
+          <p class="lead mt-6">
+            Operating under the G-FORCE brand from Jalna, we are an engineering
+            and construction solutions provider. Our work covers civil
+            construction, industrial projects, infrastructure, fabrication,
+            labour and material contracts and turnkey execution.
+          </p>
+
+          <p class="lead mt-4">
+            Alongside construction, we offer solar systems, precast cement
+            products, composites and advanced construction materials,
+            project management consultancy, and chartered civil engineer
+            and valuation services.
+          </p>
+
+          <p class="font-display font-bold text-2xl gold-text uppercase mt-6">
+            Strength • Innovation • Reliability
+          </p>
+        </div>
+
+        <!-- Image -->
+        <div class="reveal from-right">
+          <div class="about-visual">
+            <img src="assets/images/about/about.jpeg" alt="Shirsath Engineering Services Pvt Ltd" loading="lazy" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- Vision & Mission -->
+    <section class="section bg-slate blueprint vision-mission-section">
+      <div class="container">
+
+        <!-- Section Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+          <p class="eyebrow">Our Purpose & Direction</p>
+
+          <h2 class="h-sec mt-3">
+            Building Today, Shaping Tomorrow
+          </h2>
+
+        </div>
+
+        <!-- Vision & Mission Cards -->
+        <div class="grid md:grid-cols-2 gap-5 max-w-5xl mx-auto">
+
+          <!-- Vision Card -->
+          <article class="reveal from-left">
+            <div class="vm-card h-full">
+
+              <div class="vm-heading">
+                <div class="vm-icon">
+                  <i class="fa-solid fa-eye"></i>
+                </div>
+
+                <div>
+                  <span class="vm-number">01 / VISION</span>
+                  <h3 class="vm-title">Our Vision</h3>
+                </div>
+              </div>
+
+              <p class="vm-description">
+                To become a trusted and leading name in engineering,
+                construction and infrastructure development, recognised
+                for delivering innovative, sustainable and high-quality
+                solutions that contribute to a stronger future.
+              </p>
+
+              <div class="vm-points">
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Industry Leadership
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Sustainable Development
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Engineering Excellence
+                </span>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Mission Card -->
+          <article class="reveal from-right">
+            <div class="vm-card h-full">
+
+              <div class="vm-heading">
+                <div class="vm-icon">
+                  <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div>
+                  <span class="vm-number">02 / MISSION</span>
+                  <h3 class="vm-title">Our Mission</h3>
+                </div>
+              </div>
+
+              <p class="vm-description">
+                To deliver reliable and cost-effective engineering solutions
+                through skilled professionals, modern technologies and
+                responsible practices while maintaining the highest standards
+                of quality, safety and client satisfaction.
+              </p>
+
+              <div class="vm-points">
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Quality & Safety
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Client Satisfaction
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-check"></i>
+                  Continuous Innovation
+                </span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl mx-auto text-center flex flex-col items-center">
+          <p class="eyebrow">Engineering Capabilities</p>
+          <h2 class="h-sec">Expertise across sectors</h2>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><a class="reveal card" style="--d:0.0s"
+            href="construction-services.html">
+            <div class="frame h-48"><img src="assets/images/about/tower-cranes.webp" alt="Construction" loading="lazy">
+            </div><span class="h-card p-5 flex justify-between items-center">Construction <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a><a class="reveal card" style="--d:0.1s" href="construction-services.html#road">
+            <div class="frame h-48"><img src="assets/images/about/city-bridge.webp" alt="Infrastructure" loading="lazy">
+            </div><span class="h-card p-5 flex justify-between items-center">Infrastructure <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a><a class="reveal card" style="--d:0.2s" href="construction-services.html#industrial">
+            <div class="frame h-48"><img src="assets/images/projects/industrial.webp" alt="Industrial" loading="lazy">
+            </div><span class="h-card p-5 flex justify-between items-center">Industrial <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a><a class="reveal card" style="--d:0.0s" href="solar-systems.html">
+            <div class="frame h-48"><img src="assets/images/services/solar.webp" alt="Solar Solutions" loading="lazy">
+            </div><span class="h-card p-5 flex justify-between items-center">Solar Solutions <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a><a class="reveal card" style="--d:0.1s" href="composites-advanced-materials.html">
+            <div class="frame h-48"><img src="assets/images/services/composites.webp" alt="Advanced Materials"
+                loading="lazy"></div><span class="h-card p-5 flex justify-between items-center">Advanced Materials <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a><a class="reveal card" style="--d:0.2s" href="project-management-consultancy.html">
+            <div class="frame h-48"><img src="assets/images/services/pmc.webp" alt="Project Consultancy" loading="lazy">
+            </div><span class="h-card p-5 flex justify-between items-center">Project Consultancy <i
+                class="fa-solid fa-arrow-right text-gold"></i></span>
+          </a></div>
+      </div>
+    </section>
+    <section class="section bg-slate">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Our Approach</p>
+          <h2 class="h-sec">From concept to completion</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal" style="--d:0.00s">
+            <div class="step-n"><span>01</span></div>
+            <h3 class="h-card !text-base">Understanding Requirements</h3>
+            <p class="lead text-sm mt-2">We study your site, scope, purpose and constraints.</p>
+          </li>
+          <li class="reveal" style="--d:0.12s">
+            <div class="step-n"><span>02</span></div>
+            <h3 class="h-card !text-base">Planning and Consultation</h3>
+            <p class="lead text-sm mt-2">Feasibility, schedule, estimate and approach are agreed.</p>
+          </li>
+          <li class="reveal" style="--d:0.24s">
+            <div class="step-n"><span>03</span></div>
+            <h3 class="h-card !text-base">Engineering and Design</h3>
+            <p class="lead text-sm mt-2">Drawings, design coordination, BOQ and specifications.</p>
+          </li>
+          <li class="reveal" style="--d:0.36s">
+            <div class="step-n"><span>04</span></div>
+            <h3 class="h-card !text-base">Execution and Implementation</h3>
+            <p class="lead text-sm mt-2">Site mobilisation, construction and supply, with progress monitoring.</p>
+          </li>
+          <li class="reveal" style="--d:0.48s">
+            <div class="step-n"><span>05</span></div>
+            <h3 class="h-card !text-base">Quality and Project Delivery</h3>
+            <p class="lead text-sm mt-2">Inspection, snag closure, documentation and handover.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section ">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Why Choose G-FORCE</p>
+          <h2 class="h-sec">Built on engineering discipline</h2>
+        </div>
+        <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i>
+              <h3 class="h-card">Engineering Expertise</h3>
+              <p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i>
+              <h3 class="h-card">Quality-Driven Execution</h3>
+              <p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i>
+              <h3 class="h-card">Innovative Construction Solutions</h3>
+              <p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i>
+              <h3 class="h-card">Professional Project Management</h3>
+              <p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i>
+              <h3 class="h-card">Integrated Engineering Services</h3>
+              <p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i>
+              <h3 class="h-card">Reliable Project Delivery</h3>
+              <p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section isolate overflow-hidden text-center border-t border-gold/40">
+      <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp"
+        alt="" loading="lazy">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
+      <div class="container reveal">
+        <h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Ready to build a stronger future?</h2>
+        <p class="mt-5 max-w-xl mx-auto text-slate-200">Let’s work together on your next project.</p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold" href="contact.html">Contact Us <i
+              class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener"
+            href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i
+              class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
 </body>
+
 </html>

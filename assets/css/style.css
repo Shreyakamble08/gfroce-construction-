@@ -28,9 +28,9 @@
   --cut: 18px;
 
   /* Neon glow levels */
- --glow-soft: 0 0 5px rgba(57, 255, 20, 0.08);
---glow-medium: 0 0 8px rgba(57, 255, 20, 0.12);
---glow-strong: 0 0 12px rgba(57, 255, 20, 0.18);
+  --glow-soft: 0 0 5px rgba(57, 255, 20, 0.08);
+  --glow-medium: 0 0 8px rgba(57, 255, 20, 0.12);
+  --glow-strong: 0 0 12px rgba(57, 255, 20, 0.18);
 }
 
 @view-transition {
@@ -1010,6 +1010,9 @@ section.bg-navy article.rounded-2xl:hover::after {
   transform: translateX(5px);
 }
 
+.projects-section #project-grid + div {
+  margin-top: 2rem !important;
+}
 /* =========================================================
    PROJECT POPUP / DIALOG
    ========================================================= */
@@ -1331,7 +1334,6 @@ section .bg-gradient-to-r.from-matte\/90 {
   }
 }
 
-
 /* =========================================
    G-FORCE NEON GREEN THEME OVERRIDES
    Matte Black + Shiny Neon Green + White
@@ -1368,7 +1370,8 @@ body {
 
 .eyebrow::before {
   border-color: var(--neon);
-  background: linear-gradient(var(--neon), var(--neon)) center / 100% 1px no-repeat;
+  background: linear-gradient(var(--neon), var(--neon)) center / 100% 1px
+    no-repeat;
 }
 
 /* Matte backgrounds */
@@ -1377,12 +1380,7 @@ body {
 }
 
 .bg-navy {
-  background: linear-gradient(
-    135deg,
-    #080e09 0%,
-    #102014 55%,
-    #080b08 100%
-  );
+  background: linear-gradient(135deg, #080e09 0%, #102014 55%, #080b08 100%);
 }
 
 .blueprint::before {
@@ -1536,10 +1534,7 @@ section article.rounded-2xl > div > i {
 }
 
 .steps::before {
-  background: linear-gradient(
-    var(--neon),
-    rgba(57, 255, 20, 0.12)
-  );
+  background: linear-gradient(var(--neon), rgba(57, 255, 20, 0.12));
 }
 
 /* Client marquee */
@@ -1553,11 +1548,7 @@ section article.rounded-2xl > div > i {
 
 /* Project cards */
 .project-card {
-  background: linear-gradient(
-    145deg,
-    #121a12,
-    #0b100b
-  );
+  background: linear-gradient(145deg, #121a12, #0b100b);
   border-color: rgba(125, 255, 98, 0.13);
 }
 
@@ -1590,11 +1581,7 @@ dialog.overlay {
 
 .panel-head {
   background:
-    linear-gradient(
-      90deg,
-      rgba(5, 10, 5, 0.96),
-      rgba(17, 39, 15, 0.85)
-    ),
+    linear-gradient(90deg, rgba(5, 10, 5, 0.96), rgba(17, 39, 15, 0.85)),
     var(--img) center / cover;
 }
 
