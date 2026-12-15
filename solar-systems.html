@@ -1,50 +1,471 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>G-FORCE Solar Systems | Rooftop, EPC & Maintenance</title>
-<meta name="description" content="Solar product supply, system design, EPC, installation, distribution, maintenance and project consultancy services.">
-<meta name="theme-color" content="#090B0F">
-<meta property="og:type" content="website">
-<meta property="og:title" content="G-FORCE Solar Systems | Rooftop, EPC & Maintenance">
-<meta property="og:description" content="Solar product supply, system design, EPC, installation, distribution, maintenance and project consultancy services.">
-<meta property="og:image" content="assets/images/services/solar.webp">
-<link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
-<link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="assets/css/tailwind.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>G-FORCE Solar Systems | Rooftop, EPC & Maintenance</title>
+  <meta name="description"
+    content="Solar product supply, system design, EPC, installation, distribution, maintenance and project consultancy services.">
+  <meta name="theme-color" content="#090B0F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="G-FORCE Solar Systems | Rooftop, EPC & Maintenance">
+  <meta property="og:description"
+    content="Solar product supply, system design, EPC, installation, distribution, maintenance and project consultancy services.">
+  <meta property="og:image" content="assets/images/services/solar.webp">
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+  <link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <style>
+    /* =========================================
+   COMPACT SOLAR INTRODUCTION
+========================================= */
+
+    .solar-intro-section {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 5% 50%, rgba(0, 206, 14, .04), transparent 35%),
+        #080b0d;
+    }
+
+    .solar-intro-section .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .solar-eyebrow {
+      color: #00ce0e !important;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .solar-intro-title {
+      color: #f5f7f5;
+      font-size: clamp(28px, 3vw, 39px);
+      line-height: 1.17;
+      font-weight: 800;
+    }
+
+    .solar-intro-title span {
+      display: block;
+      color: #00ce0e;
+    }
+
+    .solar-intro-section .lead {
+      max-width: 570px;
+      color: #a3adb6;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    /* FEATURE GRID */
+
+    .solar-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .solar-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 12px;
+
+      border: 1px solid rgba(255, 255, 255, .07);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .035);
+
+      color: #dce5df;
+      font-size: 11px;
+      font-weight: 600;
+      transition: .3s ease;
+    }
+
+    .solar-feature i {
+      color: #00ce0e;
+      font-size: 13px;
+    }
+
+    .solar-feature:hover {
+      border-color: rgba(0, 206, 14, .35);
+      background: rgba(0, 206, 14, .06);
+    }
+
+    /* BUTTON */
+
+    .solar-intro-section .btn-gold {
+      background: linear-gradient(135deg, #00ce0e, #39ff14);
+      color: #071007;
+      font-size: 12px;
+      font-weight: 800;
+      border: none;
+      transition: .3s ease;
+    }
+
+    .solar-intro-section .btn-gold:hover {
+      box-shadow: 0 0 20px rgba(0, 206, 14, .3);
+      transform: translateY(-2px);
+    }
+
+    /* IMAGE */
+
+    .solar-intro-visual {
+      position: relative;
+      height: 370px;
+      overflow: hidden;
+      isolation: isolate;
+      border-radius: 12px;
+      border: 1px solid rgba(0, 206, 14, .22);
+      background: #101923;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, .3);
+    }
+
+    .solar-intro-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .solar-intro-visual:hover img {
+      transform: scale(1.04);
+    }
+
+    .solar-visual-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg,
+          rgba(5, 10, 13, .94),
+          transparent 65%);
+    }
+
+    .solar-visual-caption {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      z-index: 2;
+    }
+
+    .solar-visual-caption span {
+      color: #00ce0e;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .solar-visual-caption h3 {
+      color: #fff;
+      font-size: 23px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-top: 7px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 1023px) {
+      .solar-intro-visual {
+        height: 340px;
+      }
+    }
+
+    @media(max-width: 767px) {
+      .solar-intro-title {
+        font-size: 30px;
+      }
+
+      .solar-intro-visual {
+        height: 290px;
+      }
+
+      .solar-feature {
+        padding: 10px;
+        font-size: 10px;
+      }
+
+      .solar-visual-caption h3 {
+        font-size: 20px;
+      }
+    }
+
+    @media(max-width: 380px) {
+      .solar-feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+    /* Solar Scope Decorative Panel */
+    .solar-scope-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px;
+      max-width: 390px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 206, 14, .2);
+      border-radius: 16px;
+      background: linear-gradient(120deg, #111a20, #0a1015);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    }
+
+    .solar-scope-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      color: #39ff14;
+      font-size: 21px;
+      background: rgba(0, 206, 14, .1);
+      border: 1px solid rgba(57, 255, 20, .25);
+      box-shadow: 0 0 20px rgba(0, 206, 14, .12);
+    }
+
+    .solar-scope-content span {
+      color: #39ff14;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .solar-scope-content p {
+      margin-top: 5px;
+      color: #aab4bd;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .solar-scope-line {
+      position: absolute;
+      bottom: 0;
+      left: 20px;
+      width: 65px;
+      height: 2px;
+      background: #00ce0e;
+      box-shadow: 0 0 12px #00ce0e;
+    }
+
+    @media (max-width: 640px) {
+      .solar-scope-visual {
+        max-width: 100%;
+        padding: 16px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-<section class="hero hero-sm">
-  <div class="hero-media"><img src="assets/images/services/solar.webp" alt="" fetchpriority="high"></div>
-  <div class="container">
-    <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Solar Systems</nav><p class="eyebrow fade-up">Powering Progress. Energizing Tomorrow.</p>
-    <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">G-FORCE</span></span><span class="rise"><span style="--d:0.28s" class="gold-text">Solar Systems</span></span></h1>
-    <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Solar product supply, system design, EPC, installation, distribution, maintenance and project consultancy services.</p>
-    <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold" href="#categories">Explore 12 Categories <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" href="contact.html?service=Solar%20Systems">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
-  </div>
-</section><section class="section"><div class="container grid lg:grid-cols-2 gap-12 items-center">
-<div class="reveal from-left"><p class="eyebrow">Introduction</p><h2 class="h-sec">Solar, from site survey to after-sales</h2><p class="lead mt-5">We cover rooftop, ground mounted, captive and agricultural solar for homes, businesses, industry and institutions, in on-grid, off-grid and hybrid configurations.</p><p class="lead mt-5">Support continues beyond installation with cleaning, preventive maintenance, AMC, performance monitoring and audits.</p><div class="mt-8"><a class="btn btn-gold" href="contact.html?service=Solar%20Systems">Get in Touch <i class="fa-solid fa-arrow-right"></i></a></div></div>
-<div class="reveal from-right"><div class="offset-frame"><div class="frame cut h-72 md:h-[430px]"><img src="assets/images/services/solar.webp" alt="Solar Systems" loading="lazy"></div></div></div></div></section>
-<section class="section bg-slate"><div class="container grid lg:grid-cols-[.8fr_1.2fr] gap-10"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Scope of Services</p><h2 class="h-sec">What we take on</h2></div><div class="reveal"><ul class="check grid sm:grid-cols-2 gap-x-8"><li><i class="fa-solid fa-check"></i><span>Residential, Commercial & Industrial Solar</span></li><li><i class="fa-solid fa-check"></i><span>On-Grid, Off-Grid & Hybrid Solar Systems</span></li><li><i class="fa-solid fa-check"></i><span>Solar Panels, Inverters & Batteries</span></li><li><i class="fa-solid fa-check"></i><span>Complete Solar EPC Projects</span></li><li><i class="fa-solid fa-check"></i><span>Solar Rooftop Installation</span></li><li><i class="fa-solid fa-check"></i><span>Solar Agriculture Pumps</span></li><li><i class="fa-solid fa-check"></i><span>PM Surya Ghar Scheme Consultancy</span></li><li><i class="fa-solid fa-check"></i><span>PM-KUSUM Scheme Consultancy</span></li><li><i class="fa-solid fa-check"></i><span>Solar Street Lights & Outdoor Solutions</span></li><li><i class="fa-solid fa-check"></i><span>Solar Battery & Energy Storage</span></li><li><i class="fa-solid fa-check"></i><span>Solar Project Design & Estimation</span></li><li><i class="fa-solid fa-check"></i><span>Net Metering & Subsidy Assistance</span></li><li><i class="fa-solid fa-check"></i><span>Solar AMC & Maintenance</span></li><li><i class="fa-solid fa-check"></i><span>Solar Dealership & Distribution</span></li></ul></div></div></section>
-<section class="section blueprint" id="categories"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Catalogue</p><h2 class="h-sec">Explore by category</h2><p class="lead mt-5">Select a card to open its full details.</p></div>
-<div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
-<noscript><p class="lead">Please enable JavaScript to view the catalogue.</p></noscript></div></section><section class="section bg-navy"><div class="container grid md:grid-cols-2 gap-12"><div class="reveal"><p class="eyebrow">Technical Details</p><h2 class="h-sec !text-2xl mb-6">Equipment & methods</h2><ul class="check grid  gap-x-8"><li><i class="fa-solid fa-check"></i><span>Mono PERC, TOPCon and Bifacial panels</span></li><li><i class="fa-solid fa-check"></i><span>On-grid, off-grid and hybrid inverters</span></li><li><i class="fa-solid fa-check"></i><span>Lithium and lead acid battery systems</span></li><li><i class="fa-solid fa-check"></i><span>ACDB & DCDB, cables and connectors</span></li><li><i class="fa-solid fa-check"></i><span>Mounting structures</span></li><li><i class="fa-solid fa-check"></i><span>Earthing and lightning protection</span></li></ul></div><div class="reveal"><p class="eyebrow">Applications</p><h2 class="h-sec !text-2xl mb-6">Where it is used</h2><ul class="check grid  gap-x-8"><li><i class="fa-solid fa-check"></i><span>Homes & residential societies</span></li><li><i class="fa-solid fa-check"></i><span>Factories & warehouses</span></li><li><i class="fa-solid fa-check"></i><span>Shopping malls</span></li><li><i class="fa-solid fa-check"></i><span>Hospitals, schools & colleges</span></li><li><i class="fa-solid fa-check"></i><span>Hotels & resorts</span></li><li><i class="fa-solid fa-check"></i><span>Petrol pumps</span></li><li><i class="fa-solid fa-check"></i><span>Farms & irrigation</span></li><li><i class="fa-solid fa-check"></i><span>Streets & outdoor areas</span></li></ul></div></div></section><section class="section"><div class="container"><div class="reveal mb-12 max-w-2xl mx-auto text-center flex flex-col items-center"><p class="eyebrow">Brands</p><h2 class="h-sec">Solar brands we market</h2><p class="lead mt-5">Supply is subject to applicable dealership / distribution authorization.</p></div><ul class="flex flex-wrap justify-center gap-3"><li class="reveal filter !cursor-default">Waaree</li><li class="reveal filter !cursor-default">Adani Solar</li><li class="reveal filter !cursor-default">Avaada</li><li class="reveal filter !cursor-default">UTL Solar</li><li class="reveal filter !cursor-default">Servotech</li><li class="reveal filter !cursor-default">Loom Solar</li><li class="reveal filter !cursor-default">Kosol</li></ul></div></section><section class="pt-6 pb-16"><div class="container grid gap-4 sm:grid-cols-3"><div class="reveal" style="--d:0.0s"><div class="frame cut h-52"><img src="assets/images/services/solar.webp" alt="Solar Systems related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.1s"><div class="frame cut h-52"><img src="assets/images/about/city-bridge.webp" alt="Solar Systems related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.2s"><div class="frame cut h-52"><img src="assets/images/about/commercial-building.webp" alt="Solar Systems related work (representative image)" loading="lazy"></div></div></div></section><section class="section bg-slate blueprint"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Why Choose G-FORCE</p><h2 class="h-sec">Built on engineering discipline</h2></div><ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i><h3 class="h-card">Engineering Expertise</h3><p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i><h3 class="h-card">Quality-Driven Execution</h3><p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i><h3 class="h-card">Innovative Construction Solutions</h3><p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p></div></li><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i><h3 class="h-card">Professional Project Management</h3><p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i><h3 class="h-card">Integrated Engineering Services</h3><p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i><h3 class="h-card">Reliable Project Delivery</h3><p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p></div></li></ul></div></section><section class="section isolate overflow-hidden text-center border-t border-gold/40">
-  <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp" alt="" loading="lazy">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
-  <div class="container reveal"><h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Discuss your project requirements</h2><p class="mt-5 max-w-xl mx-auto text-slate-200">Get in touch with our team about solar systems.</p>
-  <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold" href="contact.html?service=Solar%20Systems">Contact Us <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="assets/js/main.js"></script>
-<script src="assets/data/solar-systems.js"></script>
-<script src="assets/js/services.js"></script>
+  <a href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip
+    to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero hero-sm">
+      <div class="hero-media"><img src="assets/images/services/solar-banner.jpg" alt="" fetchpriority="high"></div>
+      <div class="container">
+        <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a
+            href="services.html">Services</a> / Solar Systems</nav>
+        <p class="eyebrow fade-up">Powering Progress. Energizing Tomorrow.</p>
+        <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">G-FORCE</span></span><span
+            class="rise"><span style="--d:0.28s" class="gold-text">Solar Systems</span></span></h1>
+        <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Solar product supply,
+          system design, EPC, installation, distribution, maintenance and project consultancy services.</p>
+        <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold"
+            href="#categories">Explore 12 Categories <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line"
+            href="contact.html?service=Solar%20Systems">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+
+    <!-- Solar Introduction -->
+    <section class="section solar-intro-section">
+      <div class="container grid lg:grid-cols-2 gap-10 items-center">
+
+        <!-- Content -->
+        <div class="reveal from-left">
+
+          <p class="eyebrow solar-eyebrow">Introduction</p>
+
+          <h2 class="h-sec solar-intro-title mt-3">
+            Solar Solutions.
+            <span>From Survey to Support.</span>
+          </h2>
+
+          <p class="lead mt-4">
+            We provide complete solar solutions for residential,
+            commercial, industrial and agricultural applications,
+            including rooftop, ground-mounted, captive and hybrid systems.
+          </p>
+
+          <p class="lead mt-3">
+            From site assessment and system design to EPC, installation
+            and commissioning, we ensure reliable project execution.
+            Our services also include AMC, maintenance and performance
+            monitoring.
+          </p>
+
+          <!-- Highlights -->
+          <div class="solar-feature-grid mt-5">
+
+            <div class="solar-feature">
+              <i class="fa-solid fa-solar-panel"></i>
+              <span>Solar EPC & Installation</span>
+            </div>
+
+            <div class="solar-feature">
+              <i class="fa-solid fa-compass-drafting"></i>
+              <span>System Design & Planning</span>
+            </div>
+
+            <div class="solar-feature">
+              <i class="fa-solid fa-gears"></i>
+              <span>Maintenance & AMC</span>
+            </div>
+
+            <div class="solar-feature">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Performance Monitoring</span>
+            </div>
+
+          </div>
+
+          <div class="mt-6">
+            <a class="btn btn-gold" href="contact.html?service=Solar%20Systems">
+              Get in Touch
+              <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Image -->
+        <div class="reveal from-right">
+          <div class="solar-intro-visual">
+            <img src="assets/images/services/solar-1.jpg" alt="Solar energy installation" loading="lazy">
+
+            <div class="solar-visual-overlay"></div>
+
+            <div class="solar-visual-caption">
+              <span>01 / SOLAR ENERGY</span>
+              <h3>Powering a Sustainable Future.</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Scope of Services -->
+    <section class="section bg-slate">
+      <div class="container grid lg:grid-cols-[.8fr_1.2fr] gap-10">
+
+        <div class="reveal mb-8 max-w-2xl">
+          <p class="eyebrow">Scope of Services</p>
+          <h2 class="h-sec">What we take on</h2>
+
+          <!-- Decorative Solar Element -->
+          <div class="solar-scope-visual mt-7">
+            <div class="solar-scope-icon">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+
+            <div class="solar-scope-content">
+              <span>POWERING POSSIBILITIES</span>
+              <p>Complete solar solutions, built around your energy needs.</p>
+            </div>
+
+            <div class="solar-scope-line"></div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <ul class="check grid sm:grid-cols-2 gap-x-8">
+            <li><i class="fa-solid fa-check"></i><span>Residential, Commercial & Industrial Solar</span></li>
+            <li><i class="fa-solid fa-check"></i><span>On-Grid, Off-Grid & Hybrid Solar Systems</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Panels, Inverters & Batteries</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Complete Solar EPC Projects</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Rooftop Installation</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Agriculture Pumps</span></li>
+            <li><i class="fa-solid fa-check"></i><span>PM Surya Ghar Scheme Consultancy</span></li>
+            <li><i class="fa-solid fa-check"></i><span>PM-KUSUM Scheme Consultancy</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Street Lights & Outdoor Solutions</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Battery & Energy Storage</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Project Design & Estimation</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Net Metering & Subsidy Assistance</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar AMC & Maintenance</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Solar Dealership & Distribution</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+<!-- Catalogue Section -->
+    <section class="section blueprint" id="categories">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Catalogue</p>
+          <h2 class="h-sec">Explore by category</h2>
+          <p class="lead mt-5">Select a card to open its full details.</p>
+        </div>
+        <div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+        <noscript>
+          <p class="lead">Please enable JavaScript to view the catalogue.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Technical Details & Applications -->
+    <section class="section bg-navy">
+      <div class="container grid md:grid-cols-2 gap-12">
+        <div class="reveal">
+          <p class="eyebrow">Technical Details</p>
+          <h2 class="h-sec !text-2xl mb-6">Equipment & methods</h2>
+          <ul class="check grid  gap-x-8">
+            <li><i class="fa-solid fa-check"></i><span>Mono PERC, TOPCon and Bifacial panels</span></li>
+            <li><i class="fa-solid fa-check"></i><span>On-grid, off-grid and hybrid inverters</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Lithium and lead acid battery systems</span></li>
+            <li><i class="fa-solid fa-check"></i><span>ACDB & DCDB, cables and connectors</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Mounting structures</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Earthing and lightning protection</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Applications</p>
+          <h2 class="h-sec !text-2xl mb-6">Where it is used</h2>
+          <ul class="check grid  gap-x-8">
+            <li><i class="fa-solid fa-check"></i><span>Homes & residential societies</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Factories & warehouses</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Shopping malls</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Hospitals, schools & colleges</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Hotels & resorts</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Petrol pumps</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Farms & irrigation</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Streets & outdoor areas</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/data/solar-systems.js"></script>
+  <script src="assets/js/services.js"></script>
 </body>
+
 </html>
