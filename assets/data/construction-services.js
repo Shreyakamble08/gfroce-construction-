@@ -1,15 +1,19 @@
-/* Construction Services: category content, taken from the supplied service list. */
+
+/* G-FORCE Construction Services Catalogue */
 window.GF_SERVICE = {
-  "name": "Construction Services",
-  "image": "assets/images/services/construction.webp",
-  "note": "Contract execution and specialist services are subject to project scope, technical requirements, statutory approvals and applicable qualifications.",
-  "categories": [
+  name: "Construction Services",
+  image: "assets/images/services/construction.webp",
+
+  note: "Contract execution and specialist services are subject to project scope, technical requirements, statutory approvals and applicable qualifications.",
+
+  categories: [
     {
-      "id": "residential",
-      "icon": "fa-house",
-      "title": "Residential Construction Works",
-      "summary": "Bungalows, row houses, apartments, farmhouses, renovation and civil works.",
-      "items": [
+      id: "residential",
+      icon: "fa-house",
+      title: "Residential Construction Works",
+      imagePath: "assets/images/services/construction/residential.jfif",
+      summary: "Bungalows, row houses, apartments, farmhouses, renovation and civil works.",
+      items: [
         "Individual Bungalow Construction",
         "Row House Construction",
         "Residential Building Construction",
@@ -21,11 +25,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "commercial",
-      "icon": "fa-building",
-      "title": "Commercial Construction Works",
-      "summary": "Shopping, office, showroom, hospitality, healthcare and institutional buildings.",
-      "items": [
+      id: "commercial",
+      icon: "fa-building",
+      title: "Commercial Construction Works",
+      imagePath: "assets/images/services/construction/commercial.jfif",
+      summary: "Shopping, office, showroom, hospitality, healthcare and institutional buildings.",
+      items: [
         "Commercial Building Construction",
         "Shopping Complex Construction",
         "Office Building Construction",
@@ -37,11 +42,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "industrial",
-      "icon": "fa-industry",
-      "title": "Industrial & Infrastructure Construction",
-      "summary": "Factories, sheds, warehouses, cold storage, industrial flooring and compound walls.",
-      "items": [
+      id: "industrial",
+      icon: "fa-industry",
+      title: "Industrial & Infrastructure Construction",
+      imagePath: "assets/images/services/construction/industrial.jfif",
+      summary: "Factories, sheds, warehouses, cold storage, industrial flooring and compound walls.",
+      items: [
         "Factory Building Construction",
         "Industrial Shed Construction",
         "PEB Structure Construction",
@@ -53,11 +59,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "civil",
-      "icon": "fa-helmet-safety",
-      "title": "Civil & Structural Works",
-      "summary": "Earthwork, RCC, foundations, masonry, finishing and structural erection.",
-      "items": [
+      id: "civil",
+      icon: "fa-helmet-safety",
+      title: "Civil & Structural Works",
+      imagePath: "assets/images/services/construction/civil-structural.jfif",
+      summary: "Earthwork, RCC, foundations, masonry, finishing and structural erection.",
+      items: [
         "Excavation & Earthwork",
         "PCC & RCC Works",
         "Foundation & Footing Works",
@@ -71,11 +78,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "road",
-      "icon": "fa-road",
-      "title": "Road & Infrastructure Works",
-      "summary": "Concrete, asphalt and paver roads, drainage, culverts and site development.",
-      "items": [
+      id: "road",
+      icon: "fa-road",
+      title: "Road & Infrastructure Works",
+      imagePath: "assets/images/services/construction/road-infrastructure.jfif",
+      summary: "Concrete, asphalt and paver roads, drainage, culverts and site development.",
+      items: [
         "Cement Concrete Road",
         "Asphalt Road",
         "Internal Road Development",
@@ -89,11 +97,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "peb",
-      "icon": "fa-warehouse",
-      "title": "PEB & Fabrication Works",
-      "summary": "Pre-engineered buildings, steel sheds, trusses, MS fabrication, roofing and cabins.",
-      "items": [
+      id: "peb",
+      icon: "fa-warehouse",
+      title: "PEB & Fabrication Works",
+      imagePath: "assets/images/services/construction/peb-fabrication.jfif",
+      summary: "Pre-engineered buildings, steel sheds, trusses, MS fabrication, roofing and cabins.",
+      items: [
         "Pre-Engineered Building (PEB)",
         "Conventional Steel Shed",
         "Industrial Roof Structures",
@@ -107,11 +116,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "precast",
-      "icon": "fa-cubes",
-      "title": "Precast & Advanced Construction Works",
-      "summary": "Precast structures, AAC, Aerocon, PUF and FRP systems and GFRP rebar.",
-      "items": [
+      id: "precast",
+      icon: "fa-cubes",
+      title: "Precast & Advanced Construction Works",
+      imagePath: "assets/images/services/construction/precast-advanced.jfif",
+      summary: "Precast structures, AAC, Aerocon, PUF and FRP systems and GFRP rebar.",
+      items: [
         "Precast Compound Wall",
         "Precast RCC Structures",
         "Precast Toilet Blocks",
@@ -125,11 +135,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "waterproofing",
-      "icon": "fa-droplet-slash",
-      "title": "Waterproofing & Specialised Works",
-      "summary": "Waterproofing, joint treatment, crack and concrete repair and rehabilitation.",
-      "items": [
+      id: "waterproofing",
+      icon: "fa-droplet-slash",
+      title: "Waterproofing & Specialised Works",
+      imagePath: "assets/images/services/construction/waterproofing.jfif",
+      summary: "Waterproofing, joint treatment, crack and concrete repair and rehabilitation.",
+      items: [
         "Terrace Waterproofing",
         "Basement Waterproofing",
         "Bathroom Waterproofing",
@@ -141,11 +152,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "mep",
-      "icon": "fa-bolt",
-      "title": "Electrical, Plumbing & MEP Works",
-      "summary": "Electrical, plumbing, fire fighting, HVAC coordination, water tanks and STP.",
-      "items": [
+      id: "mep",
+      icon: "fa-bolt",
+      title: "Electrical, Plumbing & MEP Works",
+      imagePath: "assets/images/services/construction/electrical-plumbing-mep.jfif",
+      summary: "Electrical, plumbing, fire fighting, HVAC coordination, water tanks and STP.",
+      items: [
         "Internal Electrical Works",
         "External Electrification",
         "Plumbing & Sanitary Works",
@@ -157,11 +169,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "contracts",
-      "icon": "fa-people-group",
-      "title": "Labour & Material Contract Services",
-      "summary": "Trade-wise labour contracts, material contracts and subcontracting.",
-      "items": [
+      id: "contracts",
+      icon: "fa-people-group",
+      title: "Labour & Material Contract Services",
+      imagePath: "assets/images/services/construction/labour-material-contract.jfif",
+      summary: "Trade-wise labour contracts, material contracts and subcontracting.",
+      items: [
         "Civil Labour Contract",
         "RCC Labour Contract",
         "Brickwork Labour Contract",
@@ -175,11 +188,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "turnkey",
-      "icon": "fa-key",
-      "title": "Project Execution & Turnkey Services",
-      "summary": "Turnkey and design-and-build delivery from homes to factories and resorts.",
-      "items": [
+      id: "turnkey",
+      icon: "fa-key",
+      title: "Project Execution & Turnkey Services",
+      imagePath: "assets/images/services/construction/turnkey-projects.jfif",
+      summary: "Turnkey and design-and-build delivery from homes to factories and resorts.",
+      items: [
         "Complete Turnkey Construction",
         "Design & Build Projects",
         "Residential Turnkey Projects",
@@ -191,11 +205,12 @@ window.GF_SERVICE = {
       ]
     },
     {
-      "id": "supply",
-      "icon": "fa-truck",
-      "title": "Construction Equipment & Material Supply",
-      "summary": "Cement, steel, aggregates, concrete, blocks, panels, machinery and scaffolding.",
-      "items": [
+      id: "supply",
+      icon: "fa-truck",
+      title: "Construction Equipment & Material Supply",
+      imagePath: "assets/images/services/construction/material-supply.jfif",
+      summary: "Cement, steel, aggregates, concrete, blocks, panels, machinery and scaffolding.",
+      items: [
         "Cement & Steel Supply",
         "Sand & Aggregate Supply",
         "RMC & Concrete Supply",
