@@ -2,6 +2,7 @@
 window.GF_SERVICE = {
   "name": "Consultant",
   "image": "assets/images/services/consultant.webp",
+  "catalogueStyle": "text",
   "categories": [
     {
       "id": "survey",
