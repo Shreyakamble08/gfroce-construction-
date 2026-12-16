@@ -1,50 +1,534 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Precast Cement Products | G-FORCE Jalna</title>
-<meta name="description" content="Fly ash bricks, paver blocks and RCC precast products for buildings, sites and infrastructure.">
-<meta name="theme-color" content="#090B0F">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Precast Cement Products | G-FORCE Jalna">
-<meta property="og:description" content="Fly ash bricks, paver blocks and RCC precast products for buildings, sites and infrastructure.">
-<meta property="og:image" content="assets/images/services/precast.webp">
-<link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
-<link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="assets/css/tailwind.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Precast Cement Products | G-FORCE Jalna</title>
+  <meta name="description"
+    content="Fly ash bricks, paver blocks and RCC precast products for buildings, sites and infrastructure.">
+  <meta name="theme-color" content="#090B0F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Precast Cement Products | G-FORCE Jalna">
+  <meta property="og:description"
+    content="Fly ash bricks, paver blocks and RCC precast products for buildings, sites and infrastructure.">
+  <meta property="og:image" content="assets/images/services/precast.webp">
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+  <link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <style>
+
+/* =================================
+   PRECAST SCOPE - INDUSTRIAL DESIGN
+================================= */
+
+.precast-scope {
+  position: relative;
+  overflow: hidden;
+  background: #080b0d;
+  padding-block: 75px;
+}
+
+/* Heading layout */
+.precast-scope-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.precast-scope-heading .h-sec {
+  color: #f5f7f5;
+}
+
+.precast-scope-heading .lead {
+  max-width: 570px;
+  color: #929da3;
+}
+
+/* Category count */
+.precast-count {
+  flex-shrink: 0;
+  padding-left: 30px;
+  border-left: 1px solid rgba(57,255,20,.3);
+}
+
+.precast-count span {
+  display: block;
+  color: #39ff14;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.precast-count p {
+  margin-top: 8px;
+  color: #8d9992;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* Service items */
+.precast-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  min-height: 145px;
+  padding: 24px 20px;
+  background: #101416;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 8px;
+  transition: border-color .25s ease,
+              background .25s ease,
+              transform .25s ease;
+}
+
+.precast-item:hover {
+  transform: translateY(-3px);
+  background: #121a15;
+  border-color: rgba(0,206,14,.5);
+}
+
+/* Icon */
+.precast-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  color: #39ff14;
+  font-size: 18px;
+  border-left: 2px solid #00ce0e;
+  background: rgba(0,206,14,.07);
+}
+
+/* Text */
+.precast-item h3 {
+  margin: 5px 0 8px;
+  color: #f1f4f1;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.precast-item p {
+  color: #929da3;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Small category number */
+.precast-item-number {
+  color: #39ff14;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  opacity: .8;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .precast-scope {
+    padding-block: 55px;
+  }
+
+  .precast-scope-heading {
+    align-items: flex-start;
+  }
+
+  .precast-count {
+    display: none;
+  }
+
+  .precast-item {
+    min-height: 125px;
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .precast-item {
+    gap: 14px;
+  }
+}
+
+
+/* PRECAST PRODUCT IMAGE CARDS */
+
+.precast-card {
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(145deg, #111c2b, #080d14);
+  border: 1px solid rgba(0, 206, 14, 0.16);
+  border-radius: 12px;
+  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.precast-card:hover {
+  transform: translateY(-5px);
+  border-color: #00ce0e;
+  box-shadow: 0 12px 35px rgba(0, 206, 14, 0.10);
+}
+
+.precast-card-image {
+  height: 225px;
+  position: relative;
+  overflow: hidden;
+  background: #101a28;
+}
+
+.precast-card-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.precast-card:hover .precast-card-image img {
+  transform: scale(1.06);
+}
+
+.precast-card-number {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 10px;
+  color: #00ce0e;
+  background: rgba(5, 10, 15, .88);
+  border: 1px solid rgba(0, 206, 14, .35);
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.precast-card-content {
+  padding: 10px;
+}
+
+.precast-card-title {
+  min-height: 28px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.precast-know-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #00ce0e;
+  color: #050a0d;
+  border: 1px solid #00ce0e;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .25s ease, color .25s ease;
+}
+
+.precast-know-more:hover {
+  background: transparent;
+  color: #00ce0e;
+}
+
+.precast-know-more i {
+  transition: transform .25s ease;
+}
+
+.precast-know-more:hover i {
+  transform: translateX(4px);
+}
+
+@media (max-width: 640px) {
+  .precast-card-image {
+    height: 195px;
+  }
+
+  .precast-card-content {
+    padding: 16px;
+  }
+
+  .precast-card-title {
+    font-size: 16px;
+    min-height: auto;
+  }
+}
+
+
+  </style>
 </head>
+
 <body>
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-<section class="hero hero-sm">
-  <div class="hero-media"><img src="assets/images/services/precast.webp" alt="" fetchpriority="high"></div>
-  <div class="container">
-    <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Precast Cement Products</nav><p class="eyebrow fade-up">Quality Concrete Products. Stronger Infrastructure.</p>
-    <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">Precast</span></span><span class="rise"><span style="--d:0.28s" class="gold-text">Cement Products</span></span></h1>
-    <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Fly ash bricks, paver blocks and RCC precast products for buildings, sites and infrastructure.</p>
-    <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold" href="#categories">Explore 15 Products <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" href="contact.html?service=Precast%20Cement%20Products">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
+  <a href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip
+    to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <!-- Hero Section -->
+    <section class="hero hero-sm">
+      <div class="hero-media"><img src="assets/images/services/precast.jfif" alt="" fetchpriority="high"></div>
+      <div class="container">
+        <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a
+            href="services.html">Services</a> / Precast Cement Products</nav>
+        <p class="eyebrow fade-up">Quality Concrete Products. Stronger Infrastructure.</p>
+        <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">G-Force Precast</span></span><span
+            class="rise"><span style="--d:0.28s" class="gold-text">Cement Products</span></span></h1>
+        <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">Fly ash bricks, paver
+          blocks and RCC precast products for buildings, sites and infrastructure.</p>
+        <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold"
+            href="#categories">Explore 15 Products <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line"
+            href="contact.html?service=Precast%20Cement%20Products">Enquire Now <i
+              class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!-- Introduction Section -->
+   
+<section class="section">
+  <div class="container grid lg:grid-cols-2 gap-12 items-center">
+
+    <div class="reveal from-left">
+      <p class="eyebrow">Introduction</p>
+
+      <h2 class="h-sec">Concrete products, ready for site</h2>
+
+      <p class="lead mt-5">
+        The G-FORCE precast range offers practical and durable concrete
+        solutions for construction, infrastructure and outdoor development
+        projects. Our product range covers masonry, paving, boundary,
+        drainage and essential site utility requirements.
+      </p>
+
+      <p class="lead mt-5">
+        Manufactured for consistent quality and dependable site applications,
+        our precast products help simplify construction while offering
+        reliable performance across different project requirements.
+      </p>
+
+      <p class="lead mt-5">
+        Available sizes, shapes and profiles vary by product. Explore
+        individual product cards to view their specifications and
+        identify suitable solutions for your project.
+      </p>
+
+      <div class="mt-8">
+        <a class="btn btn-gold" href="contact.html?service=Precast%20Cement%20Products">
+          Get in Touch
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="reveal from-right">
+      <div class="offset-frame">
+        <div class="frame cut h-72 md:h-[430px]">
+          <img src="assets/images/services/precast.jfif"
+            alt="Precast Cement Products" loading="lazy">
+        </div>
+      </div>
+    </div>
+
   </div>
-</section><section class="section"><div class="container grid lg:grid-cols-2 gap-12 items-center">
-<div class="reveal from-left"><p class="eyebrow">Introduction</p><h2 class="h-sec">Concrete products, ready for site</h2><p class="lead mt-5">The G-FORCE precast range covers masonry, paving, boundary, drainage and site utility products.</p><p class="lead mt-5">Sizes, shapes and profiles vary by product. Open a product card for its listed specification.</p><div class="mt-8"><a class="btn btn-gold" href="contact.html?service=Precast%20Cement%20Products">Get in Touch <i class="fa-solid fa-arrow-right"></i></a></div></div>
-<div class="reveal from-right"><div class="offset-frame"><div class="frame cut h-72 md:h-[430px]"><img src="assets/images/services/precast.webp" alt="Precast Cement Products" loading="lazy"></div></div></div></div></section>
-<section class="section bg-slate"><div class="container grid lg:grid-cols-[.8fr_1.2fr] gap-10"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Scope of Services</p><h2 class="h-sec">What we take on</h2></div><div class="reveal"><ul class="check grid sm:grid-cols-2 gap-x-8"><li><i class="fa-solid fa-check"></i><span>Fly ash bricks and interlocking paver blocks</span></li><li><i class="fa-solid fa-check"></i><span>Precast compound and boundary wall products</span></li><li><i class="fa-solid fa-check"></i><span>RCC fencing and marking poles</span></li><li><i class="fa-solid fa-check"></i><span>RCC chambers, drain covers, hume pipes and manholes</span></li><li><i class="fa-solid fa-check"></i><span>RCC slabs, kerb stones and drainage channels</span></li><li><i class="fa-solid fa-check"></i><span>Garden benches and ready-made toilet blocks</span></li></ul></div></div></section>
-<section class="section blueprint" id="categories"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Catalogue</p><h2 class="h-sec">Explore by product</h2><p class="lead mt-5">Select a card to open its full details.</p></div>
-<div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
-<noscript><p class="lead">Please enable JavaScript to view the catalogue.</p></noscript></div></section><section class="pt-6 pb-16"><div class="container grid gap-4 sm:grid-cols-3"><div class="reveal" style="--d:0.0s"><div class="frame cut h-52"><img src="assets/images/services/precast.webp" alt="Precast Cement Products related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.1s"><div class="frame cut h-52"><img src="assets/images/projects/infrastructure.webp" alt="Precast Cement Products related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.2s"><div class="frame cut h-52"><img src="assets/images/about/city-bridge.webp" alt="Precast Cement Products related work (representative image)" loading="lazy"></div></div></div></section><section class="section bg-slate blueprint"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Why Choose G-FORCE</p><h2 class="h-sec">Built on engineering discipline</h2></div><ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i><h3 class="h-card">Engineering Expertise</h3><p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i><h3 class="h-card">Quality-Driven Execution</h3><p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i><h3 class="h-card">Innovative Construction Solutions</h3><p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p></div></li><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i><h3 class="h-card">Professional Project Management</h3><p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i><h3 class="h-card">Integrated Engineering Services</h3><p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i><h3 class="h-card">Reliable Project Delivery</h3><p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p></div></li></ul></div></section><section class="section isolate overflow-hidden text-center border-t border-gold/40">
-  <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp" alt="" loading="lazy">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
-  <div class="container reveal"><h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Discuss your project requirements</h2><p class="mt-5 max-w-xl mx-auto text-slate-200">Get in touch with our team about precast cement products.</p>
-  <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold" href="contact.html?service=Precast%20Cement%20Products">Contact Us <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="assets/js/main.js"></script>
-<script src="assets/data/precast-cement-products.js"></script>
-<script src="assets/js/services.js"></script>
+</section>
+
+
+<!-- Scope of Services -->
+<section class="section precast-scope">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="reveal precast-scope-heading">
+      <div>
+        <p class="eyebrow">Scope of Services</p>
+        <h2 class="h-sec">What we take on</h2>
+        <p class="lead mt-4">
+          A comprehensive range of precast concrete products for
+          construction, infrastructure and site development.
+        </p>
+      </div>
+
+      <div class="precast-count">
+        <span>06</span>
+        <p>Product Categories</p>
+      </div>
+    </div>
+
+    <!-- Service Grid -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-cubes-stacked"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">01</span>
+          <h3>Bricks & Paving</h3>
+          <p>Fly ash bricks and interlocking paver blocks.</p>
+        </div>
+      </article>
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-border-all"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">02</span>
+          <h3>Boundary Solutions</h3>
+          <p>Precast compound walls and boundary wall products.</p>
+        </div>
+      </article>
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">03</span>
+          <h3>Fencing & Poles</h3>
+          <p>RCC fencing and marking poles for site applications.</p>
+        </div>
+      </article>
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-water"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">04</span>
+          <h3>Drainage & Utilities</h3>
+          <p>RCC chambers, drain covers, Hume pipes and manholes.</p>
+        </div>
+      </article>
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-road"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">05</span>
+          <h3>Road & Infrastructure</h3>
+          <p>RCC slabs, kerb stones and precast drainage channels.</p>
+        </div>
+      </article>
+
+      <article class="reveal precast-item">
+        <span class="precast-item-icon">
+          <i class="fa-solid fa-building"></i>
+        </span>
+        <div>
+          <span class="precast-item-number">06</span>
+          <h3>Outdoor & Site Products</h3>
+          <p>Garden benches and ready-made toilet blocks.</p>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Product Catalogue Section -->
+    <section class="section blueprint" id="categories">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Catalogue</p>
+          <h2 class="h-sec">Explore by product</h2>
+          <p class="lead mt-5">Select a card to open its full details.</p>
+        </div>
+        <div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+        <noscript>
+          <p class="lead">Please enable JavaScript to view the catalogue.</p>
+        </noscript>
+      </div>
+    </section>
+
+    
+ <!--why choose us -->
+    <section class="section bg-slate blueprint">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Why Choose G-FORCE</p>
+          <h2 class="h-sec">Built on engineering discipline</h2>
+        </div>
+        <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i>
+              <h3 class="h-card">Engineering Expertise</h3>
+              <p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i>
+              <h3 class="h-card">Quality-Driven Execution</h3>
+              <p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i>
+              <h3 class="h-card">Innovative Construction Solutions</h3>
+              <p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i>
+              <h3 class="h-card">Professional Project Management</h3>
+              <p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i>
+              <h3 class="h-card">Integrated Engineering Services</h3>
+              <p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i>
+              <h3 class="h-card">Reliable Project Delivery</h3>
+              <p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--cta-->
+    <section class="section isolate overflow-hidden text-center border-t border-gold/40">
+      <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp"
+        alt="" loading="lazy">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
+      <div class="container reveal">
+        <h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Discuss your project requirements</h2>
+        <p class="mt-5 max-w-xl mx-auto text-slate-200">Get in touch with our team about precast cement products.</p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold"
+            href="contact.html?service=Precast%20Cement%20Products">Contact Us <i
+              class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener"
+            href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i
+              class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/data/precast-cement-products.js"></script>
+  <script src="assets/js/services.js"></script>
 </body>
+
 </html>
