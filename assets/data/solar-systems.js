@@ -3,6 +3,7 @@ window.GF_SERVICE = {
   "name": "Solar Systems",
   "image": "assets/images/services/solar.webp",
   "note": "Scheme assistance, approvals, subsidy eligibility and technical services are subject to current government / DISCOM rules and applicable authorizations.",
+  "catalogueStyle": "text",
   "categories": [
     {
       "id": "rooftop",

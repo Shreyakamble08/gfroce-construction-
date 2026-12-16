@@ -263,6 +263,164 @@
         padding: 16px;
       }
     }
+
+    
+    /* Card wrapper */
+    .service-text-card-wrap {
+      height: 100%;
+    }
+
+    /* Main card */
+    .service-text-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+
+      width: 100%;
+      height: 100%;
+      min-height: 175px;
+
+      padding: 19px;
+
+      background: #111513;
+      border: 1px solid #29312b;
+      border-radius: 11px;
+
+      transition:
+        border-color .3s ease,
+        background .3s ease,
+        transform .3s ease;
+    }
+
+    .service-text-card:hover {
+      background: #141a15;
+      border-color: #00ce0e;
+      transform: translateY(-3px);
+    }
+
+    /* Number and horizontal line */
+    .service-text-card-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      width: 100%;
+      margin-bottom: 23px;
+    }
+
+    .service-text-card-number {
+      flex-shrink: 0;
+
+      color: #00ce0e;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: .5px;
+    }
+
+    .service-text-card-line {
+      flex: 1;
+      height: 1px;
+
+      background: #29312b;
+
+      transition: background .3s ease;
+    }
+
+    .service-text-card:hover .service-text-card-line {
+      background: #00ce0e;
+    }
+
+    /* Category title */
+    .service-text-card-title {
+      margin: 0 0 18px;
+
+      color: #edf1ed;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    /* Know More button */
+    .service-text-card .precast-know-more {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+
+      margin-top: auto;
+      padding: 8px 12px;
+
+      background: #00ce0e;
+      color: #071008;
+
+      border: 1px solid #00ce0e;
+      border-radius: 9px;
+
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+
+      cursor: pointer;
+
+      transition:
+        background .25s ease,
+        color .25s ease,
+        border-color .25s ease;
+    }
+
+    .service-text-card .precast-know-more:hover {
+      background: transparent;
+      color: #00ce0e;
+      border-color: #00ce0e;
+    }
+
+    /* Button arrow */
+    .service-text-card .precast-know-more i {
+      font-size: 12px;
+      transition: transform .25s ease;
+    }
+
+    .service-text-card .precast-know-more:hover i {
+      transform: translateX(3px);
+    }
+
+    /* Focus accessibility */
+    .service-text-card .precast-know-more:focus-visible {
+      outline: 2px solid #00ce0e;
+      outline-offset: 4px;
+    }
+
+    /* =========================================
+   RESPONSIVE
+========================================= */
+
+    @media (max-width: 640px) {
+
+      .service-text-card {
+        min-height: 155px;
+        padding: 16px;
+      }
+
+      .service-text-card-top {
+        margin-bottom: 18px;
+      }
+
+      .service-text-card-number {
+        font-size: 20px;
+      }
+
+      .service-text-card-title {
+        font-size: 16px;
+        margin-bottom: 16px;
+      }
+
+      .service-text-card .precast-know-more {
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+    }
   </style>
 </head>
 
