@@ -38,10 +38,20 @@
     dlg.querySelector('.panel-body').innerHTML =
       [p.image].concat(p.photos).map(function (src) { return '<img class="w-full max-h-[340px] object-cover mb-4" src="' + esc(src) + '" alt="' + esc(p.title) + '">'; }).join('') +
       '<p class="lead">' + esc(p.description) + '</p>' +
-      (p.details.length
-        ? '<dl class="mt-5">' + p.details.map(function (d) { return '<div class="flex gap-4 py-2 border-b border-line"><dt class="text-mute w-28">' + esc(d[0]) + '</dt><dd>' + esc(d[1]) + '</dd></div>'; }).join('') + '</dl>'
-        : '<p class="mt-4 p-4 border border-line text-sm text-mute">' + PENDING + ' The image shown is representative.</p>') +
-      '<a class="btn btn-gold mt-7" href="contact.html?subject=' + encodeURIComponent('Enquiry: ' + p.title) + '">Discuss a similar project <i class="fa-solid fa-arrow-right"></i></a>';
+     (p.details.length
+  ? '<dl class="mt-5">' +
+      p.details.map(function (d) {
+        return '<div class="flex gap-4 py-2 border-b border-line">' +
+          '<dt class="text-mute w-28">' + esc(d[0]) + '</dt>' +
+          '<dd>' + esc(d[1]) + '</dd>' +
+        '</div>';
+      }).join('') +
+    '</dl>'
+  : '') +
+
+'<a class="btn btn-gold mt-7" href="contact.html?subject=' +
+  encodeURIComponent('Enquiry: ' + p.title) +
+'">Discuss a similar project <i class="fa-solid fa-arrow-right"></i></a>';
     GF.lockScroll();
     dlg.showModal();
     dlg.querySelector('.panel-body').scrollTop = 0;
