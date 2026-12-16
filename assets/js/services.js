@@ -1,5 +1,7 @@
 
-/* Renders image-based category cards and one independent overlay per category. */
+/* Renders image-based or text-only category cards
+   and one independent overlay per category. */
+
 (function () {
   var data = window.GF_SERVICE;
   var grid = document.getElementById('category-grid');
@@ -25,25 +27,28 @@
 
   data.categories.forEach(function (cat, i) {
     var num = String(i + 1).padStart(2, '0');
-   var imagePath = cat.imagePath || cat.image || data.image;
 
     var wrap = document.createElement('div');
     wrap.className = 'reveal precast-card-wrap';
     wrap.style.setProperty('--d', (i % 3) * 0.09 + 's');
 
-    wrap.innerHTML =
-      '<article class="precast-card">' +
+    /* =====================================
+       TEXT-ONLY CATALOGUE (PMC)
+    ===================================== */
 
-        '<div class="precast-card-image">' +
-          '<img src="' + esc(imagePath) + '"' +
-          ' alt="' + esc(cat.title) + '"' +
-          ' loading="lazy"' +
-          ' onerror="this.style.display=\'none\'">' +
-          '<span class="precast-card-number">' + num + '</span>' +
-        '</div>' +
+    if (data.catalogueStyle === 'text') {
 
-        '<div class="precast-card-content">' +
-          '<h3 class="precast-card-title">' +
+      wrap.classList.add('service-text-card-wrap');
+
+      wrap.innerHTML =
+        '<article class="service-text-card">' +
+
+          '<div class="service-text-card-top">' +
+            '<span class="service-text-card-number">' + num + '</span>' +
+            '<span class="service-text-card-line"></span>' +
+          '</div>' +
+
+          '<h3 class="service-text-card-title">' +
             esc(cat.title) +
           '</h3>' +
 
@@ -54,13 +59,53 @@
             'Know More' +
             ' <i class="fa-solid fa-arrow-right"></i>' +
           '</button>' +
-        '</div>' +
 
-      '</article>';
+        '</article>';
+
+    }
+
+    /* =====================================
+       IMAGE-BASED CATALOGUE (OTHER PAGES)
+    ===================================== */
+
+    else {
+
+      var imagePath = cat.imagePath || cat.image || data.image;
+
+      wrap.innerHTML =
+        '<article class="precast-card">' +
+
+          '<div class="precast-card-image">' +
+            '<img src="' + esc(imagePath) + '"' +
+            ' alt="' + esc(cat.title) + '"' +
+            ' loading="lazy"' +
+            ' onerror="this.style.display=\'none\'">' +
+            '<span class="precast-card-number">' + num + '</span>' +
+          '</div>' +
+
+          '<div class="precast-card-content">' +
+            '<h3 class="precast-card-title">' +
+              esc(cat.title) +
+            '</h3>' +
+
+            '<button type="button"' +
+              ' class="precast-know-more"' +
+              ' aria-haspopup="dialog"' +
+              ' aria-controls="ov-' + cat.id + '">' +
+              'Know More' +
+              ' <i class="fa-solid fa-arrow-right"></i>' +
+            '</button>' +
+          '</div>' +
+
+        '</article>';
+    }
 
     grid.appendChild(wrap);
 
-    /* Existing overlay content */
+    /* =====================================
+       EXISTING OVERLAY CONTENT
+    ===================================== */
+
     var body = '<p class="lead mb-2">' + esc(cat.summary) + '</p>';
 
     if (cat.specs) {

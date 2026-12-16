@@ -2,7 +2,11 @@
 window.GF_SERVICE = {
   "name": "Project Management Consultancy",
   "image": "assets/images/services/pmc.webp",
+   "catalogueStyle": "text",
+
   "note": "Services are provided as per project scope, applicable professional qualifications, statutory approvals and client requirements.",
+ 
+ 
   "categories": [
     {
       "id": "planning",
