@@ -1,50 +1,517 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Composites & Advanced Construction Materials | G-FORCE</title>
-<meta name="description" content="GFRP rebar, insulated and lightweight panels, cabins, roofing and construction consumables.">
-<meta name="theme-color" content="#090B0F">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Composites & Advanced Construction Materials | G-FORCE">
-<meta property="og:description" content="GFRP rebar, insulated and lightweight panels, cabins, roofing and construction consumables.">
-<meta property="og:image" content="assets/images/services/composites.webp">
-<link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
-<link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
-<link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="assets/css/tailwind.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add('js')</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Composites & Advanced Construction Materials | G-FORCE</title>
+  <meta name="description"
+    content="GFRP rebar, insulated and lightweight panels, cabins, roofing and construction consumables.">
+  <meta name="theme-color" content="#090B0F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Composites & Advanced Construction Materials | G-FORCE">
+  <meta property="og:description"
+    content="GFRP rebar, insulated and lightweight panels, cabins, roofing and construction consumables.">
+  <meta property="og:image" content="assets/images/services/composites.webp">
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.png">
+  <link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <style>
+    /* Catalogue grid */
+    .gf-catalogue #category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    /* Card */
+    .gf-catalogue #category-grid article {
+      background: #111513;
+      border: 1px solid #292e2b;
+      border-radius: 7px;
+      overflow: hidden;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .gf-catalogue #category-grid article:hover {
+      border-color: #00ce0e;
+      transform: translateY(-3px);
+    }
+
+    /* Image - reduced height */
+    .gf-catalogue .precast-card-image {
+      position: relative;
+      width: 100%;
+      height: 245px;
+      overflow: hidden;
+      background: #151a18;
+    }
+
+    .gf-catalogue .precast-card-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gf-catalogue #category-grid article:hover .precast-card-image img {
+      transform: scale(1.04);
+    }
+
+    /* Number strip */
+    .gf-catalogue .precast-card-number {
+      display: block;
+      padding: 5px 10px;
+      background: #151a17;
+      color: #f1f3f1;
+      font-size: 18px;
+      line-height: 1.3;
+      border-top: 1px solid #292e2b;
+      border-bottom: 1px solid #292e2b;
+    }
+
+    /* Content */
+    .gf-catalogue .precast-card-content {
+      padding: 17px 20px 18px;
+      min-height: auto;
+    }
+
+    .gf-catalogue .precast-card-title {
+      margin: 0 0 12px;
+      color: #f2f4f2;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    /* Compact neon green button */
+    .gf-catalogue .precast-know-more {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 13px;
+      background: #00ce0e;
+      border: 1px solid #00ce0e;
+      border-radius: 5px;
+      color: #071008;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .gf-catalogue .precast-know-more:hover {
+      background: transparent;
+      color: #00ce0e;
+      gap: 10px;
+    }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+      .gf-catalogue #category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .gf-catalogue .precast-card-image {
+        height: 220px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+      .gf-catalogue #category-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .gf-catalogue .precast-card-image {
+        height: 210px;
+      }
+
+      .gf-catalogue .precast-card-content {
+        padding: 15px;
+      }
+
+      .gf-catalogue .precast-card-title {
+        font-size: 18px;
+      }
+    }
+
+
+    /* COMPACT MATTE BLACK SCOPE SECTION */
+
+    .gf-scope {
+      background: #090b0d;
+      position: relative;
+    }
+
+    .gf-scope-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .gf-scope-heading h2 span {
+      color: #00ce0e;
+    }
+
+    .gf-scope-intro {
+      max-width: 350px;
+      color: #929a9d;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .gf-scope-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .gf-scope-item {
+      min-height: 65px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 13px 17px;
+      background: #111516;
+      border: 1px solid #242b27;
+      border-left: 2px solid #00ce0e;
+      transition: .25s ease;
+    }
+
+    .gf-scope-item:hover {
+      background: #151c17;
+      border-color: #00ce0e;
+      transform: translateX(3px);
+    }
+
+    .gf-scope-item>span {
+      color: #00ce0e;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      min-width: 20px;
+    }
+
+    .gf-scope-item h3 {
+      flex: 1;
+      color: #e8ece9;
+      font-size: 14px;
+      line-height: 1.45;
+      font-weight: 600;
+    }
+
+    .gf-scope-item>i {
+      color: #526052;
+      font-size: 11px;
+      transition: .25s ease;
+    }
+
+    .gf-scope-item:hover>i {
+      color: #00ce0e;
+      transform: translate(2px, -2px);
+    }
+
+    @media(max-width: 767px) {
+      .gf-scope-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+
+      .gf-scope-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .gf-scope-item {
+        min-height: 58px;
+        padding: 11px 13px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip to content</a>
-<div id="site-header"></div>
-<main id="main">
-<section class="hero hero-sm">
-  <div class="hero-media"><img src="assets/images/services/composites.webp" alt="" fetchpriority="high"></div>
-  <div class="container">
-    <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Composites and Advanced Construction Materials</nav><p class="eyebrow fade-up">Advanced Construction Materials & Composite Solutions</p>
-    <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">Composites &</span></span><span class="rise"><span style="--d:0.28s" class="gold-text">Advanced Materials</span></span></h1>
-    <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">GFRP rebar, insulated and lightweight panels, cabins, roofing and construction consumables.</p>
-    <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold" href="#categories">Explore 9 Products <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">Enquire Now <i class="fa-solid fa-arrow-right"></i></a></div>
-  </div>
-</section><section class="section"><div class="container grid lg:grid-cols-2 gap-12 items-center">
-<div class="reveal from-left"><p class="eyebrow">Introduction</p><h2 class="h-sec">Modern materials for modern building</h2><p class="lead mt-5">We supply composite reinforcement, panel systems, porta cabins, roofing sheets, AAC blocks, adhesives, premix products and interior materials.</p><p class="lead mt-5">Open a product card for its listed specification.</p><div class="mt-8"><a class="btn btn-gold" href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">Get in Touch <i class="fa-solid fa-arrow-right"></i></a></div></div>
-<div class="reveal from-right"><div class="offset-frame"><div class="frame cut h-72 md:h-[430px]"><img src="assets/images/about/steel-structure.webp" alt="Composites and Advanced Construction Materials" loading="lazy"></div></div></div></div></section>
-<section class="section bg-slate"><div class="container grid lg:grid-cols-[.8fr_1.2fr] gap-10"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Scope of Services</p><h2 class="h-sec">What we take on</h2></div><div class="reveal"><ul class="check grid sm:grid-cols-2 gap-x-8"><li><i class="fa-solid fa-check"></i><span>GFRP rebar supply</span></li><li><i class="fa-solid fa-check"></i><span>PUF and Aerocon panels</span></li><li><i class="fa-solid fa-check"></i><span>Customized porta cabins</span></li><li><i class="fa-solid fa-check"></i><span>UPVC, cement and stone coated roofing sheets</span></li><li><i class="fa-solid fa-check"></i><span>AAC blocks</span></li><li><i class="fa-solid fa-check"></i><span>Adhesives, admixtures, dry mortar and premix plaster</span></li><li><i class="fa-solid fa-check"></i><span>Interior design materials</span></li></ul></div></div></section>
-<section class="section blueprint" id="categories"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Catalogue</p><h2 class="h-sec">Explore by product</h2><p class="lead mt-5">Select a card to open its full details.</p></div>
-<div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
-<noscript><p class="lead">Please enable JavaScript to view the catalogue.</p></noscript></div></section><section class="section bg-navy"><div class="container grid md:grid-cols-2 gap-12"><div class="reveal"><p class="eyebrow">Technical Details</p><h2 class="h-sec !text-2xl mb-6">Equipment & methods</h2><ul class="check grid  gap-x-8"><li><i class="fa-solid fa-check"></i><span>GFRP Rebar diameters: 6, 8, 10, 12, 16 and 20 mm</span></li><li><i class="fa-solid fa-check"></i><span>PUF Panels: various thickness and sizes</span></li><li><i class="fa-solid fa-check"></i><span>Adhesives and admixtures: construction grade</span></li></ul></div></div></section><section class="pt-6 pb-16"><div class="container grid gap-4 sm:grid-cols-3"><div class="reveal" style="--d:0.0s"><div class="frame cut h-52"><img src="assets/images/services/composites.webp" alt="Composites and Advanced Construction Materials related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.1s"><div class="frame cut h-52"><img src="assets/images/projects/industrial.webp" alt="Composites and Advanced Construction Materials related work (representative image)" loading="lazy"></div></div><div class="reveal" style="--d:0.2s"><div class="frame cut h-52"><img src="assets/images/hero/building-modern.webp" alt="Composites and Advanced Construction Materials related work (representative image)" loading="lazy"></div></div></div></section><section class="section bg-slate blueprint"><div class="container"><div class="reveal mb-12 max-w-2xl "><p class="eyebrow">Why Choose G-FORCE</p><h2 class="h-sec">Built on engineering discipline</h2></div><ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i><h3 class="h-card">Engineering Expertise</h3><p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i><h3 class="h-card">Quality-Driven Execution</h3><p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i><h3 class="h-card">Innovative Construction Solutions</h3><p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p></div></li><li class="reveal" style="--d:0.0s"><div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i><h3 class="h-card">Professional Project Management</h3><p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p></div></li><li class="reveal" style="--d:0.1s"><div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i><h3 class="h-card">Integrated Engineering Services</h3><p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p></div></li><li class="reveal" style="--d:0.2s"><div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i><h3 class="h-card">Reliable Project Delivery</h3><p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p></div></li></ul></div></section><section class="section isolate overflow-hidden text-center border-t border-gold/40">
-  <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp" alt="" loading="lazy">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
-  <div class="container reveal"><h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Discuss your project requirements</h2><p class="mt-5 max-w-xl mx-auto text-slate-200">Get in touch with our team about composites and advanced construction materials.</p>
-  <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold" href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">Contact Us <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="assets/js/main.js"></script>
-<script src="assets/data/composites-advanced-materials.js"></script>
-<script src="assets/js/services.js"></script>
+  <a href="#main"
+    class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:top-2 focus:left-2 focus:bg-gold focus:text-matte focus:p-3">Skip
+    to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <!--Hero section -->
+    <section class="hero hero-sm">
+      <div class="hero-media"><img src="assets/images/services/composites.webp" alt="" fetchpriority="high"></div>
+      <div class="container">
+        <nav class="crumbs fade-up mb-6" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a
+            href="services.html">Services</a> / Composites and Advanced Construction Materials</nav>
+        <p class="eyebrow fade-up">Advanced Construction Materials & Composite Solutions</p>
+        <h1 class="h-hero max-w-4xl"><span class="rise"><span style="--d:0.15s" class="">G-Force Composites
+              &</span></span><span class="rise"><span style="--d:0.28s" class="gold-text">Advanced
+              Materials</span></span></h1>
+        <p class="fade-up mt-6 max-w-xl text-lg leading-relaxed text-slate-200" style="--d:.55s">GFRP rebar, insulated
+          and lightweight panels, cabins, roofing and construction consumables.</p>
+        <div class="fade-up flex flex-wrap gap-4 mt-9" style="--d:.7s"><a class="btn btn-gold"
+            href="#categories">Explore 9 Products <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line"
+            href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">Enquire Now <i
+              class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!--Intro -->
+
+    <section class="section">
+      <div class="container grid lg:grid-cols-2 gap-12 items-center">
+
+        <div class="reveal from-left">
+          <p class="eyebrow">Introduction</p>
+
+          <h2 class="h-sec">Modern Materials for Modern Building</h2>
+
+          <p class="lead mt-5">
+            G-FORCE offers a comprehensive range of advanced construction
+            materials designed to meet the evolving requirements of modern
+            infrastructure and building projects. Our product portfolio
+            includes composite reinforcement, panel systems, porta cabins,
+            roofing sheets, AAC blocks, adhesives, premix products and
+            innovative interior materials.
+          </p>
+
+          <p class="lead mt-5">
+            With solutions for residential, commercial and industrial
+            applications, we help clients explore suitable material options
+            based on their project specifications and requirements. Our focus
+            is on providing practical product choices that support efficient
+            construction, functional design and long-term usability.
+          </p>
+
+          <div class="mt-8">
+            <a class="btn btn-gold" href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">
+              Get in Touch
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal from-right">
+          <div class="offset-frame">
+            <div class="frame cut h-72 md:h-[430px]">
+              <img src="assets/images/about/steel-structure.webp" alt="Composites and Advanced Construction Materials"
+                loading="lazy">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- Scope of Services -->
+    <section class="section gf-scope">
+      <div class="container">
+
+        <div class="gf-scope-heading reveal">
+          <div>
+            <p class="eyebrow">Our Expertise</p>
+            <h2 class="h-sec mt-2">Scope of <span>Services</span></h2>
+          </div>
+          <p class="gf-scope-intro">
+            Advanced materials and specialized solutions for modern construction.
+          </p>
+        </div>
+
+        <div class="gf-scope-grid reveal">
+
+          <div class="gf-scope-item">
+            <span>01</span>
+            <h3>GFRP Rebar Supply</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>02</span>
+            <h3>PUF and Aerocon Panels</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>03</span>
+            <h3>Customized Porta Cabins</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>04</span>
+            <h3>UPVC, Cement and Stone Coated Roofing Sheets</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>05</span>
+            <h3>AAC Blocks</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>06</span>
+            <h3>Adhesives, Admixtures, Dry Mortar and Premix Plaster</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+          <div class="gf-scope-item">
+            <span>07</span>
+            <h3>Interior Design Materials</h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- Composite & Advanced Materials Catalogue -->
+    <section class="section gf-catalogue" id="categories">
+      <div class="container">
+
+        <div class="gf-catalogue-header reveal">
+
+          <div class="gf-catalogue-content">
+            <p class="eyebrow">
+              <span class="gf-catalogue-dot"></span>
+              COMPOSITES & ADVANCED MATERIALS
+            </p>
+
+            <h2 class="h-sec">
+              Explore Our <span>Material Range</span>
+            </h2>
+
+            <p class="lead mb-4">
+              Discover our selection of composite and advanced construction
+              materials for residential, commercial and industrial applications.
+            </p>
+          </div>
+
+        </div>
+
+        <div id="category-grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        </div>
+
+        <noscript>
+          <p class="lead mt-6">
+            Please enable JavaScript to explore our product catalogue.
+          </p>
+        </noscript>
+
+      </div>
+    </section>
+
+
+
+
+    <section class="section bg-navy">
+      <div class="container grid md:grid-cols-2 gap-12">
+        <div class="reveal">
+          <p class="eyebrow">Technical Details</p>
+          <h2 class="h-sec !text-2xl mb-6">Equipment & methods</h2>
+          <ul class="check grid  gap-x-8">
+            <li><i class="fa-solid fa-check"></i><span>GFRP Rebar diameters: 6, 8, 10, 12, 16 and 20 mm</span></li>
+            <li><i class="fa-solid fa-check"></i><span>PUF Panels: various thickness and sizes</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Adhesives and admixtures: construction grade</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+   
+
+
+    <!--why choose us -->
+    <section class="section bg-slate blueprint">
+      <div class="container">
+        <div class="reveal mb-12 max-w-2xl ">
+          <p class="eyebrow">Why Choose G-FORCE</p>
+          <h2 class="h-sec">Built on engineering discipline</h2>
+        </div>
+        <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-compass-drafting mb-5"></i>
+              <h3 class="h-card">Engineering Expertise</h3>
+              <p class="lead text-sm mt-3">Engineering, survey, design and technical consultancy.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-shield-halved mb-5"></i>
+              <h3 class="h-card">Quality-Driven Execution</h3>
+              <p class="lead text-sm mt-3">Quality planning, inspection and control built into project work.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-lightbulb mb-5"></i>
+              <h3 class="h-card">Innovative Construction Solutions</h3>
+              <p class="lead text-sm mt-3">Precast, PEB, GFRP and advanced material options.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.0s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-diagram-project mb-5"></i>
+              <h3 class="h-card">Professional Project Management</h3>
+              <p class="lead text-sm mt-3">Planning, coordination, monitoring and cost control.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.1s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-layer-group mb-5"></i>
+              <h3 class="h-card">Integrated Engineering Services</h3>
+              <p class="lead text-sm mt-3">Construction, materials, solar and consultancy from one firm.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:0.2s">
+            <div class="card p-7"><i class="cat-icon fa-solid fa-handshake mb-5"></i>
+              <h3 class="h-card">Reliable Project Delivery</h3>
+              <p class="lead text-sm mt-3">Structured follow-through from requirement to handover.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--cta section -->
+    <section class="section isolate overflow-hidden text-center border-t border-gold/40">
+      <img class="absolute inset-0 w-full h-full object-cover -z-10 opacity-40" src="assets/images/hero/site-dusk.webp"
+        alt="" loading="lazy">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-matte/90 via-navy/70 to-matte/90"></div>
+      <div class="container reveal">
+        <h2 class="h-hero !text-3xl md:!text-5xl max-w-3xl mx-auto">Discuss your project requirements</h2>
+        <p class="mt-5 max-w-xl mx-auto text-slate-200">Get in touch with our team about composites and advanced
+          construction materials.</p>
+        <div class="flex flex-wrap justify-center gap-4 mt-8"><a class="btn btn-gold"
+            href="contact.html?service=Composites%20and%20Advanced%20Construction%20Materials">Contact Us <i
+              class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" target="_blank" rel="noopener"
+            href="https://wa.me/919001947003?text=Hello%20G-FORCE%20Team%2C%20I%20would%20like%20to%20discuss%20my%20requirements."><i
+              class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/data/composites-advanced-materials.js"></script>
+  <script src="assets/js/services.js"></script>
 </body>
+
 </html>

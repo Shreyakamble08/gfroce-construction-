@@ -25,7 +25,7 @@
 
   data.categories.forEach(function (cat, i) {
     var num = String(i + 1).padStart(2, '0');
-    var imagePath = cat.image || data.image;
+   var imagePath = cat.imagePath || cat.image || data.image;
 
     var wrap = document.createElement('div');
     wrap.className = 'reveal precast-card-wrap';
