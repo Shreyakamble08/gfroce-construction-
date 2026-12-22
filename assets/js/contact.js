@@ -1,4 +1,3 @@
-
 /* =========================================
    G-FORCE CONTACT FORM
    WhatsApp Enquiry Integration
@@ -27,6 +26,7 @@
     mobile: document.getElementById('mobile'),
     email: document.getElementById('email'),
     service: document.getElementById('service'),
+    position: document.getElementById('position'),
     subject: document.getElementById('subject'),
     message: document.getElementById('message')
   };
@@ -54,6 +54,26 @@
 
     if (serviceOption) {
       fields.service.value = serviceOption.value;
+    }
+
+  }
+
+  // Prefill position
+  if (params.has('position') && fields.position) {
+
+    var positionValue = params.get('position');
+
+    var positionOption = Array.from(fields.position.options).find(
+      function (option) {
+
+        return option.value.toLowerCase() ===
+          positionValue.trim().toLowerCase();
+
+      }
+    );
+
+    if (positionOption) {
+      fields.position.value = positionOption.value;
     }
 
   }
@@ -217,6 +237,8 @@
 
     var field = fields[key];
 
+    if (!field) return;
+
     field.addEventListener('input', function () {
 
       clearError(field);
@@ -233,6 +255,20 @@
 
 
   // =========================================
+  // CAREER DETECTION
+  // =========================================
+
+  function isCareerEnquiry(service, position) {
+
+    return (
+      service === 'Career / Job Application' ||
+      (position && position.trim() !== '')
+    );
+
+  }
+
+
+  // =========================================
   // FORM SUBMISSION
   // =========================================
 
@@ -244,13 +280,20 @@
     status.className = 'mt-3 text-sm';
 
 
-    // Validate all fields
+    // Validate all required fields
+    var requiredFields = [
+      fields.name,
+      fields.mobile,
+      fields.email,
+      fields.service,
+      fields.subject,
+      fields.message
+    ];
+
     var isValid = true;
     var firstInvalidField = null;
 
-    Object.keys(fields).forEach(function (key) {
-
-      var field = fields[key];
+    requiredFields.forEach(function (field) {
 
       if (!validateField(field)) {
 
@@ -294,20 +337,35 @@
 
     var service = fields.service.value.trim();
 
+    var position = fields.position
+      ? fields.position.value.trim()
+      : '';
+
     var subject = fields.subject.value.trim();
 
     var message = fields.message.value.trim();
 
 
     // =========================================
+    // CAREER VS GENERAL
+    // =========================================
+
+    var career = isCareerEnquiry(service, position);
+
+
+    // =========================================
     // WHATSAPP MESSAGE TEMPLATE
     // =========================================
+
+    var introLine = career
+      ? 'I would like to apply for a position at your company.\n\n'
+      : 'I would like to enquire about your services.\n\n';
 
     var whatsappMessage =
 
       'Hello Shirsath Engineering Services Team,\n\n' +
 
-      'I would like to enquire about your services.\n\n' +
+      introLine +
 
       '--------------------------------\n' +
       'CUSTOMER DETAILS\n' +
@@ -320,10 +378,15 @@
       'Email Address: ' + email + '\n\n' +
 
       '--------------------------------\n' +
-      'ENQUIRY DETAILS\n' +
+      (career ? 'APPLICATION DETAILS\n' : 'ENQUIRY DETAILS\n') +
       '--------------------------------\n\n' +
 
       'Service Interested In: ' + service + '\n' +
+
+      (career
+        ? 'Position Applying For: ' +
+          (position || 'Not specified') + '\n'
+        : '') +
 
       'Subject: ' + subject + '\n' +
 

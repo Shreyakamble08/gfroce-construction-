@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -261,7 +260,7 @@
             </h2>
 
 
-            <form
+                        <form
               id="enquiry-form"
               class="grid sm:grid-cols-2 gap-x-5 gap-y-2"
               novalidate>
@@ -371,6 +370,10 @@
                     Consultant
                   </option>
 
+                  <option value="Career / Job Application">
+                    Career / Job Application
+                  </option>
+
                   <option value="General Enquiry">
                     General Enquiry
                   </option>
@@ -382,8 +385,64 @@
               </div>
 
 
+              <!-- POSITION (for job applications) -->
+              <div class="field">
+
+                <label for="position">
+                  Position Applying For
+                  <span class="text-mute text-sm">(optional)</span>
+                </label>
+
+                <select
+                  id="position"
+                  name="position"
+                  aria-describedby="position-error">
+
+                  <option value="">
+                    Select a position
+                  </option>
+
+                  <option value="General Manager">
+                    General Manager
+                  </option>
+
+                  <option value="Accountant">
+                    Accountant
+                  </option>
+
+                  <option value="Marketing Executive">
+                    Marketing Executive
+                  </option>
+
+                  <option value="Sales Executive">
+                    Sales Executive
+                  </option>
+
+                  <option value="Jr. Civil Engineer">
+                    Jr. Civil Engineer
+                  </option>
+
+                  <option value="Sr. Civil Engineer">
+                    Sr. Civil Engineer
+                  </option>
+
+                  <option value="Project Manager">
+                    Project Manager
+                  </option>
+
+                  <option value="Civil Supervisor">
+                    Civil Supervisor
+                  </option>
+
+                </select>
+
+                <span class="error" id="position-error"></span>
+
+              </div>
+
+
               <!-- SUBJECT -->
-              <div class="field sm:col-span-2">
+              <div class="field">
 
                 <label for="subject">
                   Subject
@@ -451,8 +510,273 @@
               </div>
 
             </form>
-
           </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CAREERS / OPEN POSITIONS
+    ========================================== -->
+    <section class="section bg-slate" id="careers">
+
+      <div class="container">
+
+        <div class="reveal mb-12 max-w-2xl">
+
+          <p class="eyebrow">
+            Careers
+          </p>
+
+          <h2 class="h-sec">
+            Open Positions
+          </h2>
+
+          <p class="lead mt-4">
+            We are growing our team in Jalna. Explore our current
+            openings and apply directly on WhatsApp or through the
+            enquiry form above.
+          </p>
+
+        </div>
+
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- GENERAL MANAGER -->
+          <article class="reveal" style="--d:0s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-user-tie text-gold mr-2"></i>
+                General Manager
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Lead overall operations, business development and
+                project delivery across the company.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20General%20Manager%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- ACCOUNTANT -->
+          <article class="reveal" style="--d:0.06s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-calculator text-gold mr-2"></i>
+                Accountant
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Manage day-to-day accounts, GST filings, payroll and
+                financial reporting.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Accountant%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- MARKETING EXECUTIVE -->
+          <article class="reveal" style="--d:0.12s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-bullhorn text-gold mr-2"></i>
+                Marketing Executive
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Generate leads, build client relationships and promote
+                our engineering and construction services.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Marketing%20Executive%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- SALES EXECUTIVE -->
+          <article class="reveal" style="--d:0s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-handshake text-gold mr-2"></i>
+                Sales Executive
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Drive sales of precast products, solar systems and
+                construction services.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Sales%20Executive%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- JR. CIVIL ENGINEER -->
+          <article class="reveal" style="--d:0.06s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-ruler-combined text-gold mr-2"></i>
+                Jr. Civil Engineer
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Assist site supervision, quantity estimation and
+                project documentation.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Jr.%20Civil%20Engineer%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- SR. CIVIL ENGINEER -->
+          <article class="reveal" style="--d:0.12s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-compass-drafting text-gold mr-2"></i>
+                Sr. Civil Engineer
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Lead design, planning and execution of civil
+                engineering projects.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Sr.%20Civil%20Engineer%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT MANAGER -->
+          <article class="reveal" style="--d:0s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-diagram-project text-gold mr-2"></i>
+                Project Manager
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Plan, coordinate and deliver projects on time and
+                within budget.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Project%20Manager%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- CIVIL SUPERVISOR -->
+          <article class="reveal" style="--d:0.06s">
+            <div class="card p-6 h-full flex flex-col">
+
+              <h3 class="h-card">
+                <i class="fa-solid fa-helmet-safety text-gold mr-2"></i>
+                Civil Supervisor
+              </h3>
+
+              <p class="lead mt-3 mb-5">
+                Supervise site work, labour and quality control on
+                construction projects.
+              </p>
+
+              <a
+                class="card-link mt-auto"
+                href="https://wa.me/919001947003?text=Hello%20Shirsath%20Engineering%20Services%20Team%2C%20I%20would%20like%20to%20apply%20for%20the%20Civil%20Supervisor%20position."
+                target="_blank"
+                rel="noopener">
+
+                Apply on WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+
+              </a>
+
+            </div>
+          </article>
 
         </div>
 
