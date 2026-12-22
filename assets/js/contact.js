@@ -438,4 +438,36 @@
   });
 
 
+
+  // =========================================
+  // CAREER APPLICATION - OPEN GMAIL DIRECTLY
+  // =========================================
+
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function (link) {
+
+    link.addEventListener('click', function (event) {
+
+      event.preventDefault();
+
+      var mailtoURL = new URL(link.href);
+
+      var recipient = mailtoURL.pathname;
+      var subject = mailtoURL.searchParams.get('subject') || '';
+      var body = mailtoURL.searchParams.get('body') || '';
+
+      var gmailURL = new URL('https://mail.google.com/mail/u/0/');
+
+      gmailURL.searchParams.set('view', 'cm');
+      gmailURL.searchParams.set('fs', '1');
+      gmailURL.searchParams.set('to', recipient);
+      gmailURL.searchParams.set('su', subject);
+      gmailURL.searchParams.set('body', body);
+
+      window.open(gmailURL.toString(), '_blank', 'noopener');
+
+    });
+
+  });
+
+
 })();

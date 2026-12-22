@@ -1621,3 +1621,114 @@ dialog.overlay {
 section.border-gold\/40 {
   border-color: rgba(57, 255, 20, 0.3);
 }
+
+
+/* =========================================
+   COMPACT CAREER CARDS
+========================================= */
+
+.career-card {
+  height: 100%;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  background: #111820;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-top: 2px solid rgba(198, 161, 91, 0.65);
+  border-radius: 5px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(198, 161, 91, 0.5);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+  background: #151e28;
+}
+
+.career-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.career-card h3 i {
+  flex-shrink: 0;
+}
+
+.career-card > p {
+  margin-top: 10px;
+  margin-bottom: 18px;
+  color: #aeb8c4;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.career-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: auto;
+}
+
+.career-btn {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid rgba(198, 161, 91, 0.55);
+  border-radius: 3px;
+  color: #e4c58e;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.career-btn:hover {
+  color: #090b0f;
+  background: #c6a15b;
+  border-color: #c6a15b;
+}
+
+.career-btn.whatsapp {
+  color: #d5e9d5;
+  border-color: rgba(91, 170, 112, 0.5);
+}
+
+.career-btn.whatsapp:hover {
+  color: #08130b;
+  background: #6da879;
+  border-color: #6da879;
+}
+
+@media (max-width: 480px) {
+  .career-card {
+    padding: 18px;
+  }
+
+  .career-card h3 {
+    font-size: 17px;
+  }
+
+  .career-btn {
+    font-size: 10px;
+    padding-inline: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .career-card,
+  .career-btn {
+    transition: none;
+  }
+}
